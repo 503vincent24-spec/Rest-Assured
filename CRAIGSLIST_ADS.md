@@ -64,14 +64,14 @@ example `restassuredmoving.net`) before posting.
 
 **Title:**
 ```
-Moving Help – Load/Unload Crew $95/hr – Licensed – Salem
+Moving Help – Load/Unload Crew $95/hr – Salem, OR
 ```
 
 **Body:**
 ```
 RENTED THE TRUCK? WE'LL LOAD IT.
 
-Rest Assured Moving LLC is a local, licensed moving LABOR crew.
+Rest Assured Moving LLC is a local moving LABOR crew (registered Oregon LLC).
 You arrange the U-Haul, Penske, Budget, PODS, U-Box, or trailer — we bring
 the trained crew to load it right, unload it at the other end, and put your
 furniture back together.
@@ -98,11 +98,11 @@ WHY PEOPLE HIRE US
 
 Please note: we provide LABOR ONLY. We don't drive or provide trucks.
 
-Serving Salem, Keizer, Woodburn, Albany & McMinnville.
-Mon–Sat, 7am–7pm.
+Serving Salem, Keizer, Woodburn, Albany, Corvallis & 20 more Oregon towns.
+Open every day, 7am–7pm.
 
 📞 Call or text: (971) 302-0120
-💻 Free quote in 30 seconds: 503vincent24-spec.github.io/Rest-Assured/estimate.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad1-main
+💻 Free quote in 30 seconds: restassuredmoving.net/estimate.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad1-main
 ```
 
 ---
@@ -136,7 +136,7 @@ LABOR ONLY — you arrange the truck or container, we do the heavy lifting.
 Salem · Keizer · Woodburn · Albany
 
 📞 Call or text (971) 302-0120 — usually answered same day
-💻 Quick quote: 503vincent24-spec.github.io/Rest-Assured/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad2-apartment
+💻 Quick quote: restassuredmoving.net/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad2-apartment
 ```
 
 ---
@@ -169,7 +169,7 @@ No fuel charges · No mileage fees · Blankets & wrap included
 Labor only — the container company handles transport.
 
 📞 Call or text (971) 302-0120
-💻 503vincent24-spec.github.io/Rest-Assured/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad3-container
+💻 restassuredmoving.net/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad3-container
 ```
 
 ---
@@ -196,10 +196,10 @@ We bring the tools, the know-how, and the extra set of hands.
 2-person crew: $95/hour · 2-hour minimum
 Flat rate quoted before we start. No surprise fees.
 
-Salem · Keizer · Woodburn · Albany · McMinnville
+Salem · Keizer · Woodburn · Albany · Corvallis · Lincoln City
 
 📞 Call or text (971) 302-0120
-💻 503vincent24-spec.github.io/Rest-Assured/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad4-assembly
+💻 restassuredmoving.net/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad4-assembly
 ```
 
 ---
@@ -215,7 +215,7 @@ Moving Labor Crew – Load/Unload Your Truck – Beaverton/Tigard/PDX
 ```
 You handle the truck. We handle the heavy lifting.
 
-Rest Assured Moving LLC sends trained, licensed movers to load
+Rest Assured Moving LLC sends trained movers to load
 and unload rental trucks, PODS, containers, and storage units across the
 west side and Portland Metro.
 
@@ -235,7 +235,7 @@ Beaverton · Hillsboro · Tigard · Portland Metro
 Labor only — we don't provide trucks or driving.
 
 📞 Call or text (971) 302-0120
-💻 503vincent24-spec.github.io/Rest-Assured/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad5-portland
+💻 restassuredmoving.net/quote.html?utm_source=craigslist&utm_medium=classified&utm_campaign=cl-ad5-portland
 ```
 
 ---

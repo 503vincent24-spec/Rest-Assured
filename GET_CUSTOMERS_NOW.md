@@ -32,7 +32,7 @@ turning on GitHub Pages, and running `./tools/set-domain.sh` (README Steps
 4. **"Do you want to add a location customers can visit?"** → **No.** You
    work at customers' homes, so you're a *service-area business*. Enter the
    business address privately; Google won't show it.
-5. **Service areas:** Salem, Keizer, Woodburn, Albany, McMinnville,
+5. **Service areas:** Salem, Keizer, Woodburn, Albany, Corvallis,
    Beaverton, Hillsboro, Tigard, Portland.
 6. **Phone / website:** `(971) 302-0120` and the live site URL. The website
    must be live and show the same name and phone number.

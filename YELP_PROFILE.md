@@ -36,10 +36,10 @@ below matches a field in Yelp for Business, so you can copy and paste.
 |---|---|
 | **Business name** | `Rest Assured Moving LLC` |
 | **Phone** | `(971) 302-0120` |
-| **Website** | `https://503vincent24-spec.github.io/Rest-Assured/?utm_source=yelp&utm_medium=listing&utm_campaign=yelp-profile` |
+| **Website** | `https://restassuredmoving.net/?utm_source=yelp&utm_medium=listing&utm_campaign=yelp-profile` |
 | **Categories (up to 3)** | 1. `Movers` · 2. `Packing Services` · 3. `Furniture Assembly` |
-| **Service area** | Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard, Portland |
-| **Hours** | Mon–Sat 7:00 AM – 7:00 PM · Sun closed |
+| **Service area** | Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon, Portland |
+| **Hours** | Every day 7:00 AM – 7:00 PM |
 | **Year established** | `2024` |
 
 > If one of the category names above is missing from Yelp's menu, start
@@ -47,7 +47,7 @@ below matches a field in Yelp for Business, so you can copy and paste.
 > suggests trucking, freight, or delivery.
 
 **Business attributes / amenities** (answer *Yes*):
-Offers free estimates · Locally owned & operated · Licensed ·
+Offers free estimates · Locally owned & operated ·
 Accepts credit cards · Accepts Venmo/Zelle/Cash App/PayPal ·
 Responds to quote requests.
 
@@ -57,8 +57,8 @@ Responds to quote requests.
 
 ### Specialties
 ```
-Rest Assured Moving LLC is a licensed, locally owned moving LABOR crew serving
-Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard,
+Rest Assured Moving LLC is a locally owned moving LABOR crew (registered Oregon LLC) serving
+Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon,
 and the Portland Metro area.
 
 You arrange the rental truck, PODS, U-Box, trailer, or storage unit — we

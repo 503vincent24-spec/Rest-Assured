@@ -50,7 +50,7 @@ by answering fast (Section 5), or only pick task types with cheaper leads.
 | **Business name** | `Rest Assured Moving LLC` |
 | **Phone** | `(971) 302-0120` |
 | **Email** | `Shawn@restassuredmoving.net` |
-| **Website** | `https://503vincent24-spec.github.io/Rest-Assured/?utm_source=angi&utm_medium=listing&utm_campaign=angi-profile` |
+| **Website** | `https://restassuredmoving.net/?utm_source=angi&utm_medium=listing&utm_campaign=angi-profile` |
 | **Business address** | Your registered business address (Angi hides it for service businesses) |
 | **Year founded** | `2024` |
 | **Employees** | `2` |
@@ -86,7 +86,7 @@ are clearly labor-only. If the task list offers a matching option, use it.
 - Vehicle or boat transport, freight, delivery
 
 **Service area:** list each ZIP code or city: Salem, Keizer, Woodburn,
-Albany, McMinnville, Beaverton, Hillsboro, Tigard, Portland. Leave out
+Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, Lebanon. Leave out
 anything farther away. Out-of-area leads waste the budget.
 
 ---
@@ -95,7 +95,7 @@ anything farther away. Out-of-area leads waste the budget.
 
 ### Business description
 ```
-Rest Assured Moving LLC is a licensed, locally owned moving labor company
+Rest Assured Moving LLC is a locally owned moving labor company (registered Oregon LLC)
 based in Salem, Oregon. You arrange the rental truck, PODS, U-Box, or
 trailer — we provide the trained crew to load it, unload it, and put your
 home back together.
@@ -112,7 +112,7 @@ are no fuel charges, mileage fees, or hidden add-ons.
 
 We plan every load before the first box goes in, wrap every piece of
 furniture, and place everything room by room at your new home. Locally
-owned and serving Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton,
+owned and serving Salem, Keizer, Woodburn, Albany, Corvallis, Beaverton,
 Hillsboro, Tigard, and Portland Metro.
 
 Rest assured, it's handled.
@@ -120,7 +120,7 @@ Rest assured, it's handled.
 
 ### Short tagline / headline (if asked)
 ```
-Licensed, local moving labor — you bring the truck, we bring the crew.
+Local moving labor — you bring the truck, we bring the crew.
 ```
 
 ### Profile photo and gallery

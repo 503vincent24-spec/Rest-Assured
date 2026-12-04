@@ -29,4 +29,4 @@ Allow: /
 Disallow: /thank-you.html
 Disallow: /404.html
 
-Sitemap: https://503vincent24-spec.github.io/Rest-Assured/sitemap.xml
+Sitemap: https://restassuredmoving.net/sitemap.xml

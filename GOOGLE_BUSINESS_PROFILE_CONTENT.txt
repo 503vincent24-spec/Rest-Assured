@@ -9,7 +9,7 @@ category, since this business does not provide that service.
 BUSINESS DESCRIPTION (750 character max — this draft is ~620 characters)
 ================================================================================
 Rest Assured Moving LLC provides professional moving labor in Salem, Oregon
-and the surrounding area, including Keizer, Woodburn, Albany, McMinnville,
+and the surrounding area, including Keizer, Woodburn, Albany, Corvallis,
 Beaverton, Hillsboro, Tigard, and Portland Metro. Our crew handles loading,
 unloading, packing, unpacking, and furniture assembly/disassembly — you
 arrange your own truck, trailer, POD, or moving container, and we provide the
@@ -64,7 +64,7 @@ ATTRIBUTES TO ENABLE (if available in your GBP dashboard)
 ================================================================================
 SERVICE AREAS (add each as a separate service area in GBP)
 ================================================================================
-Salem, OR · Keizer, OR · Woodburn, OR · Albany, OR · McMinnville, OR ·
+Salem, OR · Keizer, OR · Woodburn, OR · Wilsonville, OR · Tigard, OR · Portland, OR · Beaverton, OR · Gresham, OR · Hillsboro, OR · Milwaukie, OR · Oregon City, OR · Clackamas, OR · Lake Oswego, OR ·
 Beaverton, OR · Hillsboro, OR · Tigard, OR · Portland, OR (Metro)
 
 ================================================================================
@@ -86,7 +86,7 @@ A: Flat hourly rate based on crew size and job scope, quoted before work
 
 Q: What areas do you serve?
 A: Salem and the surrounding area, including Keizer, Woodburn, Albany,
-   McMinnville, Beaverton, Hillsboro, Tigard, and Portland Metro.
+   Corvallis, Beaverton, Hillsboro, Tigard, and Portland Metro.
 
 Q: Do you assemble furniture even if I'm not doing a full move?
 A: Yes — furniture assembly and disassembly are available as standalone
@@ -99,7 +99,7 @@ A: 1–2 weeks ahead is ideal, especially around the 1st and last weekend of
 
 Q: Do you offer same-day service?
 A: Yes, when a crew is free. Call or text (971) 302-0120 by 12 pm,
-   Monday–Saturday. Same-day service is $115/hour for 2 movers or
+   Same-day service is $115/hour for 2 movers or
    $155/hour for 3 (2-hour minimum). Tomorrow or later is our regular
    $95 or $130/hour.
 
@@ -133,7 +133,7 @@ CTA button: Learn more → [website services page link, #assembly anchor]
 
 POST 4 — "Service Area Reminder" (Update)
 Headline: Now booking across the Salem area
-Body: We serve Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton,
+Body: We serve Salem, Keizer, Woodburn, Albany, Corvallis, Beaverton,
 Hillsboro, Tigard, and Portland Metro. Wherever your move starts or ends
 locally, our crew can meet you there.
 CTA button: Check availability → [website contact page link]

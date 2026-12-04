@@ -82,8 +82,11 @@ or transport.**
   hidden business data, and in the Yelp and Angi profiles.
 - **Never ask for Yelp reviews** (Yelp's rule). Do ask for Google and Angi
   reviews.
-- **Licensed, not insured.** Shawn is licensed but carries no liability
-  insurance, so nothing may say "insured", "bonded", or "covered". The FAQ,
+- **Registered Oregon LLC; labor-only; not ODOT-certificated; not insured.**
+  Rest Assured is a registered Oregon LLC providing moving labor only; it
+  holds no ODOT household goods certificate and carries no liability
+  insurance, so nothing may say "licensed" (as a mover), "insured",
+  "bonded", or "covered". The FAQ,
   Google Q&A, and AI knowledge base say so honestly when asked. If a policy
   is bought later, search the repo for "liability insurance" to update those
   answers, the service agreement's damage clause, and `llms.txt`.
@@ -91,7 +94,7 @@ or transport.**
 ## Only the owner can do these (in order)
 
 1. ✅ Done by Claude: the web address
-   `https://503vincent24-spec.github.io/Rest-Assured/` is filled in
+   `https://restassuredmoving.net/` is filled in
    everywhere, and the work is merged into `main`.
 2. **Turn on GitHub Pages:** repository **Settings → Pages → Deploy from a
    branch → `main` / (root) → Save**. The site goes live at the address

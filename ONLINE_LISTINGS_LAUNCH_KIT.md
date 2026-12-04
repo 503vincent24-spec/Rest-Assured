@@ -19,10 +19,10 @@ the full copy for each platform.
 Business name:  Rest Assured Moving LLC
 Phone:          (971) 302-0120
 Email:          Shawn@restassuredmoving.net
-Website:        https://503vincent24-spec.github.io/Rest-Assured
+Website:        https://restassuredmoving.net
 City / ZIP:     Salem, OR 97301   (hide street address — service-area business)
-Hours:          Monday–Saturday 7:00 AM – 7:00 PM · Sunday closed
-Service area:   Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton,
+Hours:          Every day 7:00 AM – 7:00 PM
+Service area:   Salem, Keizer, Woodburn, Albany, Corvallis, Beaverton,
                 Hillsboro, Tigard, Portland Metro
 Rates:          $95/hr (2 movers) · $130/hr (3 movers) · 2-hour minimum
 Payment:        Cash, credit/debit card, Venmo, Zelle, Cash App, PayPal
@@ -35,12 +35,12 @@ Scope:          LABOR ONLY — loading, unloading, packing, unpacking,
 
 **Short (≈100 characters): Facebook intro, Nextdoor tagline, Angi headline**
 ```
-Licensed, local moving labor in Salem, OR. You bring the truck — we bring the crew.
+Local moving labor in Salem, OR. You bring the truck — we bring the crew.
 ```
 
 **Medium (≈250 characters): directory "short description" fields**
 ```
-Rest Assured Moving LLC provides licensed, local moving labor in Salem and
+Rest Assured Moving LLC provides local moving labor in Salem and
 Portland Metro: truck and PODS loading, unloading, packing, unpacking, and
 furniture assembly. Flat hourly pricing from $95/hr. No fuel or mileage fees.
 ```
@@ -90,19 +90,19 @@ on it.
      `?utm_source=facebook&utm_medium=social&utm_campaign=fb-page` to the
      website URL)
    - **Location:** choose *service area* (not a street address) and add
-     the 9 cities
-   - **Hours:** Mon–Sat 7–7
+     the 25 towns
+   - **Hours:** Every day 7–7
    - **Price range:** `$$`
 7. **Profile picture:** `assets/social/profile-1000.png`
 8. **Cover photo:** `assets/social/facebook-cover-1640x624.png`
 9. **Action button:** *Edit button* → **Get Quote** (or *Call Now* →
-   (971) 302-0120). Point *Get Quote* to `https://503vincent24-spec.github.io/Rest-Assured/quote.html`.
+   (971) 302-0120). Point *Get Quote* to `https://restassuredmoving.net/quote.html`.
 10. **Username:** Settings → Username → `@RestAssuredMovingLLC`
 11. **Turn on messaging auto-reply:** Meta Business Suite → Inbox →
     Automations → *Instant reply*:
     ```
     Thanks for messaging Rest Assured Moving! We reply within the hour
-    (Mon–Sat 7am–7pm). For the fastest quote, send your move date, home
+    (Open every day 7am–7pm). For the fastest quote, send your move date, home
     size, the truck/PODS you're using, and pickup + drop-off cities —
     or call/text (971) 302-0120.
     ```
@@ -138,9 +138,9 @@ leave it alone.
    **Header:** `assets/social/x-header-1500x500.png`
 5. **Bio (160 max):**
    ```
-   Licensed, local moving labor in Salem, OR. Loading, unloading, packing & furniture assembly. You bring the truck, we bring the crew. 📲 (971) 302-0120
+   Local moving labor in Salem, OR. Loading, unloading, packing & furniture assembly. You bring the truck, we bring the crew. 📲 (971) 302-0120
    ```
-6. **Location:** `Salem, Oregon` · **Website:** `https://503vincent24-spec.github.io/Rest-Assured/?utm_source=x&utm_medium=social&utm_campaign=x-profile`
+6. **Location:** `Salem, Oregon` · **Website:** `https://restassuredmoving.net/?utm_source=x&utm_medium=social&utm_campaign=x-profile`
 7. Post `ig-06-text-for-quote.png` with "Moving in the Salem area? Text us your move date, home size, and truck. Free quotes, usually same day. 📲 (971) 302-0120" and **pin it**.
 8. Check notifications once a week for messages. No regular posting
    needed.
@@ -210,7 +210,7 @@ booked job stays above 40% of an average job's revenue.
 **Accounts**
 - [ ] Google Business Profile claimed and verification requested
 - [ ] Facebook Page created (§3), Post 1 pinned
-- [ ] Nextdoor business page claimed, 9 cities added
+- [ ] Nextdoor business page claimed, 25 towns added
 - [ ] Yelp page claimed, address hidden, 3 categories set
 - [ ] Craigslist account made; Ad 1 (Salem) and Ad 5 (Portland) posted
 - [ ] Angi: per-lead prices in writing, budget cap set, only labor-only tasks turned on

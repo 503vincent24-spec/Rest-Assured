@@ -38,7 +38,7 @@ responses. This document ties them together into a complete, repeatable workflow
 
 **If inquiry comes via phone:** Take all notes during the call. Follow up with a written quote by email within 2 hours so the customer has a record.
 
-**If it's a same-day request** (call or text by 12 pm, Mon–Sat):
+**If it's a same-day request** (call or text by 12 pm):
 1. Check that a crew is actually free and can arrive with enough daylight
    left in the day *before* saying yes. Never promise a same-day crew you
    don't have.
