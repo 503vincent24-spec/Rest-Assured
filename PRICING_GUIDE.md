@@ -102,7 +102,7 @@ over the regular $95 and $130. Next-day and later bookings are regular
 price.
 
 **What it is:** the crew arrives the same day the customer books. Requests
-come by call or text by 12 pm, Mon–Sat, and only when a crew is actually
+come by call or text by 12 pm, and only when a crew is actually
 free. The web form is answered within a business day, so it can't take
 same-day jobs; the site tells customers to call or text instead.
 

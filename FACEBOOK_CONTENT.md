@@ -7,7 +7,7 @@
 **Page Name:** Rest Assured Moving LLC
 **Username/Vanity URL:** @RestAssuredMovingLLC (or @RestAssuredMovingSalem if taken)
 **Category:** Moving Company → or "Local Service" if Moving Company implies transportation
-**Website:** 503vincent24-spec.github.io/Rest-Assured
+**Website:** restassuredmoving.net
 **Phone:** (971) 302-0120
 **Email:** Shawn@restassuredmoving.net
 **Profile picture:** `assets/social/profile-1000.png`
@@ -32,12 +32,12 @@ We handle loading and unloading for rental trucks, trailers, PODS, and moving co
 
 We are not a full-service moving company. We don't own trucks or provide transportation between locations. You choose your truck rental, container, or trailer — we show up with the crew, the equipment, and the expertise to make everything around that decision go right.
 
-Serving Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard, and Portland Metro. Flat hourly pricing, no fuel surcharges, no hidden fees. Free quotes — usually within one business day.
+Serving Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon. Flat hourly pricing, no fuel surcharges, no hidden fees. Free quotes — usually within one business day.
 
 📞 (971) 302-0120
 📧 Shawn@restassuredmoving.net
-🌐 503vincent24-spec.github.io/Rest-Assured
-🕐 Mon–Sat, 7am–7pm
+🌐 restassuredmoving.net
+🕐 Open every day, 7am–7pm
 
 ---
 
@@ -54,7 +54,7 @@ We load, unload, pack, unpack, and assemble furniture. You bring the rental truc
 
 No transportation. No trucks. Just the crew for the part of moving day that takes the most out of you. 💪
 
-Serving Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard & Portland Metro. Free quotes — message us or call (971) 302-0120.
+Serving Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon. Free quotes — message us or call (971) 302-0120.
 
 #SalemOregon #MovingLabor #MovingDay #SalemMovers #RestAssuredMoving
 
@@ -86,7 +86,7 @@ Your invoice → reflects actual hours at the agreed rate
 
 That's it. No fine print.
 
-Get a free quote at 503vincent24-spec.github.io/Rest-Assured 🧾
+Get a free quote at restassuredmoving.net 🧾
 
 #MovingLabor #FlatRatePricing #SalemOR #TransparentPricing
 
@@ -148,7 +148,7 @@ Lock in your crew before your date books up. Summer moves fill fast — especial
 
 Free quote → flat hourly rate → no obligation.
 
-Message us or request a quote at 503vincent24-spec.github.io/Rest-Assured. We respond within one business day.
+Message us or request a quote at restassuredmoving.net. We respond within one business day.
 
 #MovingLabor #SalemOregon #BookNow #MovingDay
 
@@ -233,15 +233,14 @@ For most moves, it costs less too. 💡
 🗺️ We cover more ground than people think.
 
 Our service area includes:
-📍 Salem & Keizer
-📍 Woodburn & Albany
-📍 McMinnville & Yamhill County
-📍 Beaverton, Hillsboro & Tigard
-📍 Portland Metro
+📍 Portland Metro — Portland, Beaverton, Tigard, Hillsboro, Gresham & more
+📍 Salem area — Salem, Keizer, Woodburn, Silverton, Dallas & more
+📍 Mid-Valley — Albany, Corvallis, Lebanon & Jefferson
+📍 The coast — Lincoln City
 
 One flat hourly rate — no location fees anywhere on this list.
 
-Moving in this area? Get a free quote at 503vincent24-spec.github.io/Rest-Assured.
+Moving in this area? Get a free quote at restassuredmoving.net.
 
 #SalemOregon #PortlandMetro #WillametteValley #MovingLabor #ServiceArea
 
@@ -267,7 +266,7 @@ May through August is our busiest season — and the dates people want most book
 
 Free, no-obligation quote → usually within one business day.
 
-503vincent24-spec.github.io/Rest-Assured or call (971) 302-0120.
+restassuredmoving.net or call (971) 302-0120.
 
 #SummerMove #MovingLabor #SalemOregon #BookEarly
 
@@ -305,7 +304,7 @@ Ready to hand off the heavy lifting?
 Whatever you need — loading, unloading, packing, unpacking, furniture assembly, or all of the above — we have a crew for it.
 
 Here's how to get started:
-1. Request a free quote at 503vincent24-spec.github.io/Rest-Assured
+1. Request a free quote at restassuredmoving.net
 2. We respond with crew size + flat hourly rate
 3. Confirm and get on the schedule
 

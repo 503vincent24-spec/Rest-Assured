@@ -20,7 +20,7 @@ Replace [BRACKETED] items before publishing.
 
 Rest Assured Moving LLC provides professional moving labor in Salem, Oregon and the surrounding area — loading, unloading, packing, unpacking, and furniture assembly. We are a labor-only company: you arrange your own truck, trailer, POD, or container, and we provide the trained crew to load it, unload it, pack for it, and put everything back together on the other end.
 
-Serving Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard, and the Portland Metro area. Flat hourly pricing, no fuel surcharges, no hidden fees. Free quotes.
+Serving Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon. Flat hourly pricing, no fuel surcharges, no hidden fees. Free quotes.
 
 ---
 
@@ -66,13 +66,12 @@ Wednesday: 7:00 AM – 7:00 PM
 Thursday: 7:00 AM – 7:00 PM
 Friday: 7:00 AM – 7:00 PM
 Saturday: 7:00 AM – 7:00 PM
-Sunday: Closed
+Sunday: 7:00 AM – 7:00 PM
 
 ---
 
 ## 6. Service Areas (add each individually)
-Salem, OR · Keizer, OR · Woodburn, OR · Albany, OR · McMinnville, OR
-Beaverton, OR · Hillsboro, OR · Tigard, OR · Portland, OR
+Salem, OR · Keizer, OR · Woodburn, OR · Wilsonville, OR · Tigard, OR · Portland, OR · Beaverton, OR · Gresham, OR · Hillsboro, OR · Milwaukie, OR · Oregon City, OR · Clackamas, OR · Lake Oswego, OR · Troutdale, OR · Sheridan, OR · Forest Grove, OR · Silverton, OR · Lincoln City, OR · Dallas, OR · Molalla, OR · Aurora, OR · Albany, OR · Jefferson, OR · Corvallis, OR · Lebanon, OR
 
 ---
 
@@ -95,13 +94,13 @@ A: Yes. Furniture assembly and disassembly are available as completely standalon
 A: We recommend 1–2 weeks ahead, especially around the 1st and last weekend of the month. We accommodate shorter-notice requests when the schedule allows.
 
 **Q: Do you offer same-day service?**
-A: Yes, when a crew is free. Call or text (971) 302-0120 by 12 pm, Monday–Saturday, and we'll tell you right away whether we can make it today. Same-day service is $115 per hour for 2 movers or $155 per hour for 3, with the usual 2-hour minimum, and we confirm the rate by text before the crew heads out. Booking for tomorrow or later is our regular $95 or $130 per hour. Please call or text for same-day jobs; the quote form isn't checked fast enough.
+A: Yes, when a crew is free. Call or text (971) 302-0120 by 12 pm, and we'll tell you right away whether we can make it today. Same-day service is $115 per hour for 2 movers or $155 per hour for 3, with the usual 2-hour minimum, and we confirm the rate by text before the crew heads out. Booking for tomorrow or later is our regular $95 or $130 per hour. Please call or text for same-day jobs; the quote form isn't checked fast enough.
 
 **Q: What areas do you serve?**
-A: Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard, and the greater Portland Metro area.
+A: Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon, and the greater Portland Metro area.
 
-**Q: Are you licensed and insured?**
-A: We're licensed: Rest Assured Moving LLC is a licensed Oregon business. We don't carry liability insurance at this time. Furniture is wrapped in blankets or shrink wrap before it moves, and we do a walkthrough with you before we leave. If anything is damaged, tell us before the crew leaves and Shawn will work it out with you directly.
+**Q: Are you a registered Oregon business?**
+A: Yes — Rest Assured Moving LLC is a registered Oregon LLC. We provide moving labor only: loading, unloading, packing, unpacking, and in-home help for customers who arrange their own truck, PODS, or container. Furniture is wrapped in blankets or shrink wrap before it moves, and we do a walkthrough with you before we leave. If anything is damaged, tell us before the crew leaves and Shawn will work it out with you directly. If your building has specific requirements for movers, let us know before booking so we can talk through them.
 
 ---
 
@@ -113,7 +112,7 @@ Post 1–2 per week, rotating these content types.
 **POST 1 — Introduction (pin this one at launch)**
 Headline: Salem's moving labor specialists — meet Rest Assured Moving LLC.
 
-Body: We handle the loading, unloading, packing, unpacking, and furniture assembly for your move. You arrange the truck, trailer, or container — we bring the trained crew to fill it, empty it, and put everything back together. Serving Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard, and Portland Metro. Free quotes, flat hourly pricing.
+Body: We handle the loading, unloading, packing, unpacking, and furniture assembly for your move. You arrange the truck, trailer, or container — we bring the trained crew to fill it, empty it, and put everything back together. Serving Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon. Free quotes, flat hourly pricing.
 
 CTA: Get a Quote → [website quote page URL]
 
@@ -149,7 +148,7 @@ CTA: Book Now → [website contact page URL]
 **POST 5 — Service Area**
 Headline: Serving Salem to Portland Metro — same rate, no location fees.
 
-Body: Rest Assured Moving LLC provides professional moving labor across 9 cities in the Willamette Valley and Portland Metro — Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard, and Portland. No location surcharges within our service area. One flat hourly rate, wherever your move starts or ends locally.
+Body: Rest Assured Moving LLC provides professional moving labor across 25 Oregon towns in the Willamette Valley and Portland Metro — Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon. No location surcharges within our service area. One flat hourly rate, wherever your move starts or ends locally.
 
 CTA: Check Your Area → [website service-area page URL]
 

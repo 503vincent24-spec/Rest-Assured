@@ -40,8 +40,8 @@ From $95/hr · Salem–Portland
 
 | Title | URL |
 |---|---|
-| Free quote | `https://503vincent24-spec.github.io/Rest-Assured/quote.html?utm_source=instagram&utm_medium=social&utm_campaign=ig-bio` |
-| See prices | `https://503vincent24-spec.github.io/Rest-Assured/estimate.html?utm_source=instagram&utm_medium=social&utm_campaign=ig-bio-estimate` |
+| Free quote | `https://restassuredmoving.net/quote.html?utm_source=instagram&utm_medium=social&utm_campaign=ig-bio` |
+| See prices | `https://restassuredmoving.net/estimate.html?utm_source=instagram&utm_medium=social&utm_campaign=ig-bio-estimate` |
 
 Link straight to the quote page. Link-in-bio tools like Linktree add an
 extra tap, and every extra tap loses some customers. The UTM tags mean
@@ -82,12 +82,12 @@ Automations (covers Instagram and Facebook together):
   Thanks for reaching out to Rest Assured Moving! 👋 For a fast quote,
   send: 1) your move date, 2) home size + any stairs, 3) the truck or
   container you're using, 4) pickup & drop-off cities. We reply within
-  the hour, Mon–Sat 7am–7pm. Prefer to talk? Call/text (971) 302-0120.
+  the hour, Open every day 7am–7pm. Prefer to talk? Call/text (971) 302-0120.
   ```
 - **Frequently asked questions** (tap-to-ask buttons in the chat):
   - *How much does it cost?* → "$95/hr for 2 movers, $130/hr for 3, 2-hour minimum. Blankets & wrap included, no fuel or mileage fees. A ground-floor 1-bedroom load usually runs $190–$238."
   - *Do you bring a truck?* → "We're labor-only, which keeps us cheaper than full-service movers. Book a U-Haul, Penske, or PODS, and we'll load and unload it."
-  - *What areas do you cover?* → "Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard & Portland Metro."
+  - *What areas do you cover?* → "Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon."
   - *How do I book?* → "Send your move date and home size here, or text (971) 302-0120. We'll confirm the crew and rate in writing."
 - **Away message** (outside 7am–7pm): "We're off the clock but will reply first thing in the morning. Send your move date and home size and we'll have a quote ready."
 
@@ -110,15 +110,15 @@ job's city) on every post.** Instagram shows posts to nearby people.
 
 | # | Type | Asset | Caption (hook → body → call to action) |
 |---|---|---|---|
-| 1 | Image | `ig-01-intro.png` | **Rented the truck? We'll load it.** 💪 Rest Assured Moving is Salem's labor-only moving crew: loading, unloading, packing & furniture assembly. Licensed & local, from $95/hr, no fuel fees. 📲 Text (971) 302-0120 for a free quote. |
+| 1 | Image | `ig-01-intro.png` | **Rented the truck? We'll load it.** 💪 Rest Assured Moving is Salem's labor-only moving crew: loading, unloading, packing & furniture assembly. Local Oregon LLC, from $95/hr, no fuel fees. 📲 Text (971) 302-0120 for a free quote. |
 | 2 | Image | `ig-02-prices.png` | **Here's what moving help actually costs in Salem.** No "call for pricing" games. $95/hr for 2 movers, $130/hr for 3, blankets & wrap included. Save this for moving day 📌 and DM us your move date for an exact quote. |
 | 3 | Reel | Phone video: wrapping a dresser in blankets, 10–15 sec | **This is why your furniture arrives without scratches.** Every piece gets wrapped, every time, at no extra charge. Moving soon? Link in bio for a free quote. |
 | 4 | Image | `ig-04-labor-only.png` | **Why hire labor-only movers?** You book the U-Haul or PODS yourself and pay only for the crew, not full-service mover prices. Text (971) 302-0120. |
 | 5 | Reel | Time-lapse: empty rental truck → tightly packed, 15–20 sec | **2 hours of loading in 15 seconds.** ⏩ Heavy items low and forward, everything wrapped, no wasted space. You bring the truck, we bring the crew. Free quote: link in bio. |
 | 6 | Image | `ig-03-how-it-works.png` | **Booking us takes one text.** 1️⃣ Send your move details 2️⃣ Get your crew size + rate in writing 3️⃣ We do the heavy lifting. 📲 (971) 302-0120 |
 | 7 | Reel | Assembly reveal: flat-pack boxes → finished bed frame, 10–15 sec | **IKEA bed frame, start to finish. Zero leftover screws.** We do furniture assembly with or without a move. From $95/hr. DM "ASSEMBLY" for a quote. |
-| 8 | Image | `ig-05-service-area.png` | **Where we work** 📍 Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard & Portland Metro. No mileage fees inside our area. Which city are you moving to? 👇 |
-| 9 | Image | `ig-06-text-for-quote.png` *(pin this)* | **Free quote, usually the same day.** Text us 3 things: your move date, home size, and your truck or container. That's it. 📲 (971) 302-0120 · Mon–Sat 7am–7pm |
+| 8 | Image | `ig-05-service-area.png` | **Where we work** 📍 Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon. No mileage fees inside our area. Which city are you moving to? 👇 |
+| 9 | Image | `ig-06-text-for-quote.png` *(pin this)* | **Free quote, usually the same day.** Text us 3 things: your move date, home size, and your truck or container. That's it. 📲 (971) 302-0120 · Open every day 7am–7pm |
 
 | 10 | Image | `ig-07-full-wrap.png` | **Every piece padded and sealed.** 🛡️ This is Full Wrap: moving blankets plus stretch wrap on every piece of furniture, for moves where we load and unload. Ask for it when you book. 📲 (971) 302-0120 |
 | 11 | Image | `ig-08-packed-tight.png` | **Packed tight. Nothing shifts.** 📦 A real load in a customer's rental truck: heavy items low, bins and bags floor to ceiling. You bring the truck, we load it right. Free quote: link in bio. |

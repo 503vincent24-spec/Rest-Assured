@@ -39,7 +39,9 @@ Append the city name to any Tier 1/2 phrase for city-specific pages or content:
 - furniture assembly Beaverton OR
 - moving help Hillsboro Oregon
 - moving labor Tigard OR
-- moving labor McMinnville Oregon
+- moving labor Corvallis Oregon
+- moving labor Gresham Oregon
+- moving labor Lincoln City Oregon
 - moving labor Portland Metro
 
 ### Keywords to Avoid
@@ -78,7 +80,7 @@ These attract the wrong searcher (people who want a truck + driver):
 
 ### service-area.html
 - **Title:** Moving Labor Service Areas | Salem, Keizer, Portland Metro | Rest Assured Moving LLC
-- **Meta description:** Rest Assured Moving LLC serves Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard, and Portland Metro with professional moving labor.
+- **Meta description:** Rest Assured Moving LLC serves Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon with professional moving labor.
 - **H1:** Serving the Willamette Valley & Portland Metro
 - **Schema:** LocalBusiness with areaServed (implemented)
 - **City anchor IDs:** #salem, #keizer, #woodburn, #albany, #mcminnville, #beaverton, #hillsboro, #tigard
@@ -95,7 +97,7 @@ These attract the wrong searcher (people who want a truck + driver):
 
 ### quote.html
 - **Title:** Free Moving Labor Quote | Rest Assured Moving LLC | Salem, OR
-- **Meta description:** Get a free, no-obligation moving labor quote from Rest Assured Moving LLC. Serving Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton, Hillsboro, Tigard & Portland Metro.
+- **Meta description:** Get a free, no-obligation moving labor quote from Rest Assured Moving LLC. Serving Salem, Keizer, Woodburn, Wilsonville, Tigard, Portland, Beaverton, Gresham, Hillsboro, Milwaukie, Oregon City, Clackamas, Lake Oswego, Troutdale, Sheridan, Forest Grove, Silverton, Lincoln City, Dallas, Molalla, Aurora, Albany, Jefferson, Corvallis, and Lebanon.
 
 ---
 
@@ -115,8 +117,8 @@ Woodburn sits at the midpoint of the Salem–Portland corridor on I-5, making it
 ### Albany
 Albany, Oregon's growing residential market includes communities from Timber Ridge to the Historic Downtown area. Rest Assured Moving LLC provides loading and unloading services, packing, unpacking, and furniture assembly in Albany — all with the same transparent pricing as our core Salem service area.
 
-### McMinnville
-McMinnville and Yamhill County see steady residential movement driven by the wine country economy, retiree relocation, and growing families. Moving labor in McMinnville, Oregon from Rest Assured Moving LLC covers all standard services with no location surcharges.
+### Corvallis
+Corvallis and Benton County see steady residential movement driven by Oregon State University, healthcare, and growing families. Moving labor in Corvallis, Oregon from Rest Assured Moving LLC covers all standard services with no location surcharges.
 
 ### Beaverton
 Beaverton is one of Oregon's fastest-growing cities, with a dense residential market and high tech-sector relocation activity. Moving labor in Beaverton, Oregon from Rest Assured Moving LLC serves all city neighborhoods including Murrayhill, Aloha, and Cedar Hills — same rate, no Portland Metro surcharge.
@@ -198,7 +200,7 @@ Ensure consistent NAP (Name, Address, Phone) across:
 Name:    Rest Assured Moving LLC
 Address: [FULL STREET ADDRESS, SALEM, OR ZIP]
 Phone:   (971) 302-0120
-Website: 503vincent24-spec.github.io/Rest-Assured
+Website: restassuredmoving.net
 ```
 NAP must be **identical** on every platform — abbreviations, punctuation, and spacing count.
 

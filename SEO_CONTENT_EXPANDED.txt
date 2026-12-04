@@ -110,7 +110,7 @@ bracketed values before publishing:
     "addressRegion": "OR",
     "addressCountry": "US"
   },
-  "openingHours": "Mo-Sa 07:00-19:00",
+  "openingHours": "Mo-Su 07:00-19:00",
   "url": "https://www.restassuredmovingllc.com"
 }
 </script>

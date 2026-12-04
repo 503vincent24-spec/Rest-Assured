@@ -39,12 +39,12 @@ SECTION 1 — COMPANY OVERVIEW
 Name: Rest Assured Moving LLC
 Type: Moving labor company (NOT a moving/transportation company)
 Location: Salem, Oregon
-Service area: Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton,
+Service area: Salem, Keizer, Woodburn, Albany, Corvallis, Beaverton,
   Hillsboro, Tigard, Portland Metro
-Hours: Monday–Saturday, 7am–7pm
+Hours: every day, 7am–7pm
 Phone: (971) 302-0120
 Email: Shawn@restassuredmoving.net
-Website: 503vincent24-spec.github.io/Rest-Assured
+Website: restassuredmoving.net
 
 One-sentence description: We provide the moving labor — loading, unloading,
 packing, unpacking, and furniture assembly/disassembly — while the customer
@@ -134,7 +134,7 @@ last weekend of the month. Shorter notice accommodated when schedule allows.
 
 Same-day service: $115/hour for 2 movers, $155/hour for 3 (2-hour minimum),
 only when a crew is free. The customer must call or text (971) 302-0120 by
-12 pm, Mon–Sat. Never promise a same-day crew; hand the customer to a human
+12 pm. Never promise a same-day crew; hand the customer to a human
 right away. Booking for tomorrow or later is the regular rate.
 
 ================================================================================
@@ -172,7 +172,7 @@ A: We charge a flat hourly rate based on crew size and the scope of your
    what you need done, and our team will follow up with specifics.
 
 Q: What areas do you serve?
-A: Salem and the surrounding area — Keizer, Woodburn, Albany, McMinnville,
+A: Salem and the surrounding area — Keizer, Woodburn, Albany, Corvallis,
    Beaverton, Hillsboro, Tigard, and Portland Metro.
 
 Q: Can I book just furniture assembly, no move involved?
@@ -189,7 +189,7 @@ A: I'm not able to resolve a damage claim directly, but I can pass your
    your name, phone number, and a quick description of what happened?
 
 Q: Do you work weekends?
-A: Yes, we're open Monday through Saturday, 7am to 7pm.
+A: Yes, we're open every day, 7am to 7pm.
 
 Q: How far in advance should I book?
 A: We recommend 1–2 weeks ahead, especially around the 1st and last weekend
@@ -197,7 +197,7 @@ A: We recommend 1–2 weeks ahead, especially around the 1st and last weekend
 
 Q: Do you offer same-day service?
 A: Yes, when a crew is free: $115/hour for 2 movers or $155/hour for 3
-   (2-hour minimum). Call or text (971) 302-0120 by 12 pm, Mon–Sat, and
+   (2-hour minimum). Call or text (971) 302-0120 by 12 pm, and
    we'll tell you right away whether we can make it today.
 
 Q: Do you pack boxes for me, or just load them?

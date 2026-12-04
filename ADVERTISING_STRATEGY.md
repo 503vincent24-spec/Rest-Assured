@@ -121,7 +121,7 @@ SECTION 4 — FACEBOOK / INSTAGRAM ADS
   contact page) — test both, leads forms tend to convert more but can be
   lower-intent than someone who clicks through to the actual site.
 - **Audience targeting:**
-  - Location: Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton,
+  - Location: Salem, Keizer, Woodburn, Albany, Corvallis, Beaverton,
     Hillsboro, Tigard, Portland Metro (radius or city-list targeting)
   - Age: 25–55 (primary renter/homeowner moving demographic)
   - Interests/behaviors: "Recently moved," "Home improvement," "Moving and

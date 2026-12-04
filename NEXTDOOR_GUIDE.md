@@ -22,10 +22,10 @@ who hires moving labor.
 
 - **Business name:** Rest Assured Moving LLC
 - **Category:** Moving Company (or Home Services if that category implies transportation — verify)
-- **Service area:** Add all 9 cities individually
+- **Service area:** Add all 25 towns individually
 - **Phone:** (971) 302-0120
-- **Website:** 503vincent24-spec.github.io/Rest-Assured
-- **Hours:** Monday–Saturday, 7:00 AM – 7:00 PM
+- **Website:** restassuredmoving.net
+- **Hours:** Every day, 7:00 AM – 7:00 PM
 - **Profile photo:** `assets/social/profile-1000.png` · **Cover:** `assets/social/facebook-cover-1640x624.png`
 
 ---
@@ -39,10 +39,10 @@ furniture assembly. Labor only: you arrange the truck, trailer, PODS,
 or container — we provide the trained crew.
 
 Flat hourly pricing. No fuel surcharges. No hidden fees.
-Serving Salem, Keizer, Woodburn, Albany, McMinnville, Beaverton,
+Serving Salem, Keizer, Woodburn, Albany, Corvallis, Beaverton,
 Hillsboro, Tigard, and Portland Metro.
 
-Free quotes: (971) 302-0120 | 503vincent24-spec.github.io/Rest-Assured
+Free quotes: (971) 302-0120 | restassuredmoving.net
 ```
 
 ---
@@ -85,7 +85,7 @@ Once every 10–14 days is safer for long-term standing.
 Rest Assured Moving LLC — moving labor in [NEIGHBORHOOD]
 Loading, unloading, packing, unpacking, and furniture assembly.
 Flat hourly rate, no fuel fees, free quotes.
-(971) 302-0120 | 503vincent24-spec.github.io/Rest-Assured
+(971) 302-0120 | restassuredmoving.net
 ```
 
 *Helpful tip (performs better than pure ads):*
@@ -93,7 +93,7 @@ Flat hourly rate, no fuel fees, free quotes.
 Moving tip from the Rest Assured crew: measure your doorways AND your
 furniture before moving day. A couch that fits through one door won't
 always fit through another — 5 minutes now saves a lot of frustration.
-We're Salem's labor-only moving crew. 503vincent24-spec.github.io/Rest-Assured
+We're Salem's labor-only moving crew. restassuredmoving.net
 ```
 
 *Seasonal:*
