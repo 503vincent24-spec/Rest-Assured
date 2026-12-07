@@ -14,8 +14,8 @@
      paste it into FORM_ID so your address is not in the page source.
      If the POST fails for any reason, the visitor falls back to a
      pre-filled email, so a lead is never silently dropped.        */
-  var LEAD_EMAIL = 'Shawn@restassuredmoving.net';
-  var FORM_ID    = LEAD_EMAIL;  // ← ALIAS SWAP POINT: replace LEAD_EMAIL with the FormSubmit private alias string from the activation email (one-line change; alias not yet retrieved — business mailbox was suspended Dec 6, 2026).
+  var LEAD_EMAIL = 'shawn.vincent1007@gmail.com';  // Lead destination rerouted 2026-12-07 per Shawn (business Workspace mailbox suspended Dec 6). Public contact email stays Shawn@restassuredmoving.net.
+  var FORM_ID    = LEAD_EMAIL;  // ← ALIAS SWAP POINT: replace LEAD_EMAIL with the FormSubmit private alias string from the activation email (one-line change; alias arrives with the activation email for the new destination; swap it in right after activation).
   var ENDPOINT   = 'https://formsubmit.co/ajax/' + FORM_ID;
   var PHONE      = '(971) 302-0120';
   var TEL        = '+19713020120';
