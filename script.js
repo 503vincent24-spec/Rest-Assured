@@ -15,7 +15,7 @@
      If the POST fails for any reason, the visitor falls back to a
      pre-filled email, so a lead is never silently dropped.        */
   var LEAD_EMAIL = 'Shawn@restassuredmoving.net';
-  var FORM_ID    = LEAD_EMAIL;  // ← replace with FormSubmit alias after activation
+  var FORM_ID    = LEAD_EMAIL;  // ← ALIAS SWAP POINT: replace LEAD_EMAIL with the FormSubmit private alias string from the activation email (one-line change; alias not yet retrieved — business mailbox was suspended Dec 6, 2026).
   var ENDPOINT   = 'https://formsubmit.co/ajax/' + FORM_ID;
   var PHONE      = '(971) 302-0120';
   var TEL        = '+19713020120';
@@ -107,7 +107,7 @@
       if (button) { button.disabled = false; button.innerHTML = label; }
       if (box) {
         box.innerHTML = '<strong>Almost there!</strong> We couldn\'t send your request automatically. ' +
-          '<a href="' + esc(mailto) + '" style="color:var(--emerald-700);text-decoration:underline;font-weight:700;">Tap here to send it by email</a> ' +
+          '<a href="' + esc(mailto) + '" style="color:var(--gold-deep);text-decoration:underline;font-weight:700;">Tap here to send it by email</a> ' +
           '(it\'s already filled in), or call us at <a href="tel:' + TEL + '" style="font-weight:700;">' + PHONE + '</a>.';
         box.classList.add('visible');
         box.setAttribute('tabindex', '-1');
@@ -134,7 +134,7 @@
     $$('[required], input[type="email"], input[type="tel"]', scope).forEach(function (f) {
       var val = f.value.trim();
       if (!val && !f.required) { setError(f, null, false); return; }
-      var bad = !val;
+      var bad = (f.type === 'checkbox' || f.type === 'radio') ? !f.checked : !val;
       var msg = null;
       if (!bad && f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
         bad = true; msg = 'Please enter a valid email address.';
@@ -267,6 +267,16 @@
       on(dateField, 'input', checkSameDay);
       checkSameDay();
     }
+    ['pickup', 'destination'].forEach(function (k) {
+      var f = $('[name="' + k + '"]', quoteForm);
+      if (f && qs.get(k) && !f.value) f.value = qs.get(k);
+    });
+    var preScenario = qs.get('scenario');
+    if (preScenario) {
+      $$('input[name="scenario"]', quoteForm).forEach(function (r) {
+        if (r.value === preScenario) r.checked = true;
+      });
+    }
     var preEstimate = qs.get('estimate');
     var estField = $('[name="online_estimate"]', quoteForm);
     if (preEstimate && estField) estField.value = preEstimate;
@@ -292,6 +302,7 @@
         ['Email', g('email') || '—'],
         ['Preferred contact', g('contact_pref') || '—'],
         ['Best time to call', g('best_time') || 'No preference'],
+        ['Scenario', g('scenario') || '—'],
         ['Services', d.getAll('services').join(', ')],
         ['Move date', g('move_date') || 'Not set'],
         ['Date flexibility', g('date_flex')],
@@ -299,7 +310,9 @@
         ['Truck / container', g('truck_arranged')],
         ['Pickup', g('pickup') || '—'],
         ['Destination', g('destination') || '—'],
+        ['Access', g('access') || '—'],
         ['Notes', g('notes') || '—'],
+        ['Labor-only acknowledged', g('labor_ack') ? 'Yes' : 'No'],
         ['Heard about us', g('referral') || '—']
       ];
       if (g('online_estimate')) fields.push(['Online estimate shown', g('online_estimate')]);
@@ -364,6 +377,93 @@
       });
     }, { threshold: 0.5 });
     statEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ── Homepage: scenario chips preset the quote start ──── */
+  var qsScenario = $('#qs-scenario');
+  $$('.scenario-chip').forEach(function (chip) {
+    on(chip, 'click', function () {
+      $$('.scenario-chip').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      if (qsScenario) qsScenario.value = chip.dataset.scenario || '';
+      var est = $('#estimator');
+      if (est && chip.dataset.scenario === 'Storage unit') {
+        var jobBtns = $$('.hp-job');
+        jobBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.job === 'one' ? 'true' : 'false'); });
+        if (window.__hpEstimate) window.__hpEstimate();
+      }
+    });
+  });
+
+  /* ── Homepage estimator (matches the published table) ─── */
+  var hpSize = $('#hp-size');
+  if (hpSize) {
+    var HP = [
+      { size: 'Studio / 1 room', one: '$190', both: '$238–$380', wrap: '$330–$473', crewOne: 2, crewBoth: 2, rental: 'a 10–12 ft rental truck or small container' },
+      { size: '1 bedroom', one: '$190–$238', both: '$333–$475', wrap: '$445–$635', crewOne: 2, crewBoth: 2, rental: 'a 10–12 ft rental truck or small container' },
+      { size: '2 bedrooms', one: '$285–$428', both: '$585–$845', wrap: '$745–$1,070', crewOne: 2, crewBoth: 3, rental: 'a 15–17 ft rental truck or mid-size container' },
+      { size: '3 bedrooms', one: '$390–$585', both: '$780–$1,170', wrap: '$1,105–$1,495', crewOne: 3, crewBoth: 3, rental: 'a 20–26 ft rental truck or large container' },
+      { size: '4+ bedrooms', one: '$585–$845', both: '$1,105–$1,625', wrap: '$1,470–$2,120', crewOne: 3, crewBoth: 3, rental: 'a 26 ft rental truck, a large container, or two trips' }
+    ];
+    var hpJob = 'one';
+    var hpEstimate = function () {
+      var idx = hpSize.value === '' ? -1 : parseInt(hpSize.value, 10);
+      var price = $('#hp-price'), meta = $('#hp-meta'), crew = $('#hp-crew'),
+          rental = $('#hp-rental'), link = $('#hp-quote-link'), access = $('#hp-access');
+      if (idx < 0 || !HP[idx]) {
+        price.textContent = 'Select options above';
+        crew.textContent = "Pick a home size and we'll size the crew.";
+        rental.textContent = '';
+        return;
+      }
+      var row = HP[idx];
+      var crewN = hpJob === 'one' ? row.crewOne : row.crewBoth;
+      var rate = crewN === 3 ? 130 : 95;
+      price.textContent = row[hpJob];
+      var accessNote = access && access.value === 'hard'
+        ? 'Multiple flights or a long carry usually pushes toward the top of the range.'
+        : (access && access.value === 'stairs' ? 'One flight of stairs adds a little time — expect the middle of the range.' : 'Easy access keeps you toward the low end of the range.');
+      meta.textContent = 'Crew of ' + crewN + ' · $' + rate + '/hr · 2-hour minimum · blankets, shrink wrap & equipment included · $0 fuel/mileage fees. ' + accessNote;
+      crew.textContent = 'Crew of ' + crewN + (crewN === 3 ? ' — right-sized for this home so the job finishes in one pass.' : ' — right-sized for this home size.');
+      rental.textContent = 'Rental guidance: most ' + row.size.toLowerCase() + ' moves fit ' + row.rental + '. You choose and book the rental; we plan the load around it.';
+      var svcs = hpJob === 'one' ? 'Loading' : (hpJob === 'wrap' ? 'Loading,Unloading,Full Wrap' : 'Loading,Unloading');
+      link.href = 'quote.html?services=' + encodeURIComponent(svcs) +
+        '&home_size=' + encodeURIComponent(row.size.replace('Studio / 1 room', 'Studio / 1 room')) +
+        '&estimate=' + encodeURIComponent(row[hpJob] + ' (' + crewN + '-person crew)');
+    };
+    window.__hpEstimate = hpEstimate;
+    on(hpSize, 'change', hpEstimate);
+    on($('#hp-access'), 'change', hpEstimate);
+    $$('.hp-job').forEach(function (b) {
+      on(b, 'click', function () {
+        $$('.hp-job').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        hpJob = b.dataset.job;
+        hpEstimate();
+      });
+    });
+    hpEstimate();
+  }
+
+  /* ── Town checker ─────────────────────────────────────── */
+  var townBtn = $('#town-check-btn');
+  if (townBtn) {
+    var TOWNS = ['Salem','Keizer','Woodburn','Wilsonville','Tigard','Portland','Beaverton','Gresham','Hillsboro','Milwaukie','Oregon City','Clackamas','Lake Oswego','Troutdale','Sheridan','Forest Grove','Silverton','Lincoln City','Dallas','Molalla','Aurora','Albany','Jefferson','Corvallis','Lebanon'];
+    var checkTown = function () {
+      var input = $('#town-input'), result = $('#town-result');
+      var q = (input.value || '').trim().toLowerCase();
+      if (!q) { result.textContent = 'Type a town name to check coverage.'; result.className = 'town-result'; return; }
+      var hit = TOWNS.filter(function (t) { return t.toLowerCase() === q; })[0];
+      if (hit) {
+        result.innerHTML = 'Yes — we cover ' + hit + '. Same flat rate: $95/hr for 2 movers. <a href="quote.html?pickup=' + encodeURIComponent(hit) + '">Get a ' + hit + ' quote →</a>';
+        result.className = 'town-result ok';
+      } else {
+        result.innerHTML = 'That town is outside our 25-town Oregon service area. <a href="contact.html">Ask us anyway</a> — if it is near a listed town we may still be able to help, and we will tell you honestly either way.';
+        result.className = 'town-result no';
+      }
+    };
+    on(townBtn, 'click', checkTown);
+    on($('#town-input'), 'keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); checkTown(); } });
   }
 
 })();
