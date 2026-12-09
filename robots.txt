@@ -21,12 +21,10 @@ User-agent: Amazonbot
 User-agent: meta-externalagent
 User-agent: CCBot
 Allow: /
-Disallow: /thank-you.html
 Disallow: /404.html
 
 User-agent: *
 Allow: /
-Disallow: /thank-you.html
 Disallow: /404.html
 
 Sitemap: https://restassuredmoving.net/sitemap.xml

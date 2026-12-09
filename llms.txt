@@ -39,7 +39,7 @@
 
 ## Pages
 
-- [Home](https://restassuredmoving.net/index.html): overview, typical prices, promises
+- [Home](https://restassuredmoving.net/): overview, typical prices, promises
 - [Services](https://restassuredmoving.net/services.html): each service and pricing details
 - [Service area](https://restassuredmoving.net/service-area.html): cities served
 - [FAQ](https://restassuredmoving.net/faq.html): 24 answers on pricing, booking, damage, tipping, specialty items

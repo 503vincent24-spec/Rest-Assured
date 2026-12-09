@@ -82,10 +82,35 @@
       .finally(function () { if (timer) clearTimeout(timer); });
   }
 
-  function trackLead(kind) {
-    // Picked up by Google Ads / GA4 / Meta if their tags are added later; no-op otherwise.
+  /* ── Analytics events (GA4) ──────────────────────────────
+     The Google tag (gtag.js) only sends events issued through
+     gtag('event', …); a bare dataLayer push is a Tag Manager
+     trigger and never reaches GA4 on this site. Every event
+     below goes through gtag with beacon transport so a tap on
+     "Call" or a redirect cannot drop it.                     */
+  function trackEvent(name, params) {
     try {
-      (window.dataLayer = window.dataLayer || []).push({ event: 'generate_lead', lead_type: kind });
+      var p = params || {};
+      if (typeof window.gtag === 'function') {
+        p.transport_type = 'beacon';
+        window.gtag('event', name, p);
+      }
+      (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: name }, p));
+    } catch (e) { /* analytics must never block a lead */ }
+  }
+
+  function trackLead(kind, delivered) {
+    // Delivered leads fire generate_lead on thank-you.html (see
+    // the analytics block at the end of this file) so the
+    // redirect can never race the event. A lead that falls
+    // back to the visitor's email app is NOT counted as a
+    // generated lead until they actually send it.
+    if (delivered) {
+      store('ra_lead', kind);
+    } else {
+      trackEvent('lead_fallback_shown', { lead_type: kind });
+    }
+    try {
       if (typeof window.fbq === 'function') window.fbq('track', 'Lead');
     } catch (e) { /* analytics must never block a lead */ }
   }
@@ -99,7 +124,7 @@
     if (button) { button.disabled = true; button.textContent = 'Sending…'; }
 
     sendLead(form, subject, fields).then(function (delivered) {
-      trackLead(kind);
+      trackLead(kind, delivered);
       if (delivered) { window.location.href = THANK_YOU; return; }
 
       // Delivery failed: hand the visitor a pre-filled email so the lead still lands.
@@ -224,6 +249,7 @@
 
     var showStep = function (idx, scroll) {
       idx = Math.max(0, Math.min(idx, steps.length - 1));
+      if (idx > current) trackEvent('quote_step_complete', { step_completed: current + 1, steps_total: steps.length });
       steps.forEach(function (s, i) { s.classList.toggle('active', i === idx); });
       stepInds.forEach(function (ind, i) {
         ind.classList.toggle('active',   i === idx);
@@ -385,6 +411,7 @@
     on(chip, 'click', function () {
       $$('.scenario-chip').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
       chip.setAttribute('aria-pressed', 'true');
+      trackEvent('scenario_select', { scenario: chip.dataset.scenario || '' });
       if (qsScenario) qsScenario.value = chip.dataset.scenario || '';
       var est = $('#estimator');
       if (est && chip.dataset.scenario === 'Storage unit') {
@@ -427,6 +454,7 @@
       crew.textContent = 'Crew of ' + crewN + (crewN === 3 ? ' — right-sized for this home so the job finishes in one pass.' : ' — right-sized for this home size.');
       rental.textContent = 'Rental guidance: most ' + row.size.toLowerCase() + ' moves fit ' + row.rental + '. You choose and book the rental; we plan the load around it.';
       var svcs = hpJob === 'one' ? 'Loading' : (hpJob === 'wrap' ? 'Loading,Unloading,Full Wrap' : 'Loading,Unloading');
+      trackEvent('estimate_view', { home_size: row.size, job_type: hpJob, estimate: row[hpJob] });
       link.href = 'quote.html?services=' + encodeURIComponent(svcs) +
         '&home_size=' + encodeURIComponent(row.size.replace('Studio / 1 room', 'Studio / 1 room')) +
         '&estimate=' + encodeURIComponent(row[hpJob] + ' (' + crewN + '-person crew)');
@@ -454,6 +482,7 @@
       var q = (input.value || '').trim().toLowerCase();
       if (!q) { result.textContent = 'Type a town name to check coverage.'; result.className = 'town-result'; return; }
       var hit = TOWNS.filter(function (t) { return t.toLowerCase() === q; })[0];
+      trackEvent('town_check', { town: q.slice(0, 60), served: hit ? 'yes' : 'no' });
       if (hit) {
         result.innerHTML = 'Yes — we cover ' + hit + '. Same flat rate: $95/hr for 2 movers. <a href="quote.html?pickup=' + encodeURIComponent(hit) + '">Get a ' + hit + ' quote →</a>';
         result.className = 'town-result ok';
@@ -465,5 +494,71 @@
     on(townBtn, 'click', checkTown);
     on($('#town-input'), 'keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); checkTown(); } });
   }
+
+
+  /* ── Lead & funnel measurement ──────────────────────────
+     Key events in GA4: generate_lead, phone_click,
+     text_click, quote_cta_click. The rest map the funnel
+     (quote_start → form_start → quote_step_complete →
+     generate_lead) and local demand (town_check).           */
+
+  // A delivered lead lands here: fire generate_lead once.
+  if (/thank-you\.html$/.test(location.pathname)) {
+    var leadKind = store('ra_lead');
+    var viaFormService = document.referrer.indexOf('formsubmit.co') !== -1;
+    if (leadKind || viaFormService) {
+      trackEvent('generate_lead', {
+        lead_type: leadKind || 'form',
+        landing_page: store('ra_landing') || '',
+        lead_source: store('ra_source') || ''
+      });
+      store('ra_lead', '');
+    }
+  }
+
+  // Calls, texts, emails and quote taps — the lead channels
+  // GA4 cannot see on its own (tel:/sms: are not outbound).
+  on(document, 'click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var text = (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 80);
+    var loc = a.closest('header') ? 'header'
+      : a.closest('footer') ? 'footer'
+      : a.closest('.mobile-cta, .sticky-cta, .cta-bar') ? 'sticky_bar' : 'body';
+    if (href.indexOf('tel:') === 0) {
+      trackEvent('phone_click', { link_text: text, cta_location: loc });
+    } else if (href.indexOf('sms:') === 0) {
+      trackEvent('text_click', { link_text: text, cta_location: loc });
+    } else if (href.indexOf('mailto:') === 0) {
+      trackEvent('email_click', {
+        link_text: text, cta_location: loc,
+        context: a.closest('#form-success, #contact-success') ? 'lead_fallback' : 'site'
+      });
+    } else if (a.id === 'est-quote-link' || a.id === 'hp-quote-link') {
+      trackEvent('estimate_to_quote', { link_text: text, cta_location: loc });
+    } else if (/(^|\/)quote\.html(\?|$)/.test(href)) {
+      trackEvent('quote_cta_click', { link_text: text, cta_location: loc });
+    }
+  });
+
+  // First touch on a lead form, once per form.
+  [['#quote-form', 'quote'], ['#contact-form', 'contact']].forEach(function (pair) {
+    var form = $(pair[0]);
+    if (!form) return;
+    var started = false;
+    on(form, 'input', function () {
+      if (started) return;
+      started = true;
+      trackEvent('form_start', { form_name: pair[1] });
+    });
+  });
+
+  // Homepage two-field quote start.
+  $$('.quote-start').forEach(function (form) {
+    on(form, 'submit', function () {
+      trackEvent('quote_start', { scenario: qsScenario ? (qsScenario.value || '') : '' });
+    });
+  });
 
 })();
