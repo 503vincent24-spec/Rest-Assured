@@ -7,16 +7,14 @@
   'use strict';
 
   /* ── Lead delivery config ─────────────────────────────────
-     Leads are POSTed to FormSubmit (free, no account, no backend).
-     The FIRST submission triggers a one-time activation email to
-     LEAD_EMAIL — click "Activate Form" in it or no leads arrive.
-     After activating, FormSubmit emails you a random alias string;
-     paste it into FORM_ID so your address is not in the page source.
-     If the POST fails for any reason, the visitor falls back to a
-     pre-filled email, so a lead is never silently dropped.        */
-  var LEAD_EMAIL = 'shawn.vincent1007@gmail.com';  // Lead destination rerouted 2026-12-07 per Shawn (business Workspace mailbox suspended Dec 6). Site displays this Gmail as contact email while the Workspace mailbox is suspended; swap back when it is restored.
-  var FORM_ID    = LEAD_EMAIL;  // ← ALIAS SWAP POINT: replace LEAD_EMAIL with the FormSubmit private alias string from the activation email (one-line change; alias arrives with the activation email for the new destination; swap it in right after activation).
-  var ENDPOINT   = 'https://formsubmit.co/ajax/' + FORM_ID;
+     Leads are POSTed to Web3Forms (free, 250/mo, access key
+     bound to LEAD_EMAIL). Switched Dec 2026 after FormSubmit's
+     outage. If the POST fails for any reason, the visitor falls
+     back to a pre-filled email, so a lead is never silently
+     dropped.                                                  */
+  var LEAD_EMAIL = 'shawn.vincent1007@gmail.com'; // Lead destination rerouted 2026-12-07 per Shawn (business Workspace mailbox suspended Dec 6). Site displays this Gmail as contact email while the Workspace mailbox is suspended; swap back when it is restored.
+  var ACCESS_KEY = '66af3c85-1b4e-418d-b593-7c035db9e35f';
+  var ENDPOINT   = 'https://api.web3forms.com/submit';
   var PHONE      = '(971) 302-0120';
   var TEL        = '+19713020120';
   var THANK_YOU  = 'thank-you.html';
@@ -58,12 +56,12 @@
   }
 
   function sendLead(form, subject, fields) {
-    var payload = { _subject: subject, _template: 'table', _captcha: 'false' };
+    var payload = { access_key: ACCESS_KEY, subject: subject, from_name: 'Rest Assured website' };
     fields.forEach(function (f) { payload[f[0]] = f[1]; });
     var hp = $('[name="_honey"]', form);
-    payload._honey = hp ? hp.value : '';
+    payload.botcheck = hp ? hp.value : '';
     var reply = $('[name="email"]', form);
-    if (reply && reply.value) payload._replyto = reply.value;
+    if (reply && reply.value) payload.replyto = reply.value;
 
     if (!window.fetch) return Promise.resolve(false);
     var ctrl = window.AbortController ? new AbortController() : null;
@@ -75,8 +73,8 @@
       signal: ctrl ? ctrl.signal : undefined
     }).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (json) {
-        // FormSubmit answers 200 with success:"false" (e.g. form not yet activated)
-        return res.ok && String(json.success) !== 'false';
+        // Web3Forms answers {"success": true} only when the lead was delivered
+        return res.ok && json.success === true;
       });
     }).catch(function () { return false; })
       .finally(function () { if (timer) clearTimeout(timer); });
@@ -505,7 +503,7 @@
   // A delivered lead lands here: fire generate_lead once.
   if (/thank-you\.html$/.test(location.pathname)) {
     var leadKind = store('ra_lead');
-    var viaFormService = document.referrer.indexOf('formsubmit.co') !== -1;
+    var viaFormService = document.referrer.indexOf('web3forms.com') !== -1 || document.referrer.indexOf('formsubmit.co') !== -1;
     if (leadKind || viaFormService) {
       trackEvent('generate_lead', {
         lead_type: leadKind || 'form',
