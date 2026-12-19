@@ -296,13 +296,6 @@ table.price-table td strong { font-family: var(--font-display); font-size: var(-
 .photo-card { margin: 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); background: #fff; box-shadow: var(--shadow-sm); }
 .photo-card img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; }
 .photo-card figcaption { padding: .9rem 1.1rem; font-size: var(--text-sm); color: var(--ink-soft); }
-.photo-placeholder {
-  border: 2px dashed var(--gold-deep); border-radius: var(--radius-lg); background: var(--paper-2);
-  aspect-ratio: 4/3; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: .4rem; text-align: center; padding: 1.2rem; color: var(--gold-bronze);
-}
-.photo-placeholder strong { font-family: var(--font-display); text-transform: uppercase; letter-spacing: .04em; }
-.photo-placeholder span { font-size: var(--text-sm); color: var(--ink-muted); }
 
 /* Town checker */
 .town-checker { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.6rem; box-shadow: var(--shadow-sm); }
