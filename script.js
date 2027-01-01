@@ -277,7 +277,14 @@
     }
     var preAccess = qs.get('access');
     var notes = $('[name="notes"]', quoteForm);
-    if (preAccess && notes && !notes.value) notes.value = 'Access: ' + preAccess;
+    var accessSel = $('[name="access"]', quoteForm);
+    if (preAccess && accessSel) {
+      var accessMatched = false;
+      $$('option', accessSel).forEach(function (o) { if (o.value === preAccess) { accessSel.value = o.value; accessMatched = true; } });
+      if (!accessMatched && notes && !notes.value) notes.value = 'Access: ' + preAccess;
+    }
+    var preNotes = qs.get('notes');
+    if (preNotes && notes) notes.value = notes.value ? notes.value + '\n' + preNotes : preNotes;
     // Same-day jobs need a call or text, not a form that's answered within a business day
     var dateField = $('[name="move_date"]', quoteForm), sameDayHint = $('#same-day-hint', quoteForm);
     var todayISO = function () {
@@ -420,21 +427,35 @@
     });
   });
 
-  /* ── Homepage estimator (matches the published table) ─── */
+  /* ── Homepage estimator (base ranges match the published table) ─── */
   var hpSize = $('#hp-size');
   if (hpSize) {
+    // lo/hi = crew hours (2-hr min, billed in 30-min increments after);
+    // wrapFee = Full Wrap flat supply fee from the table.
     var HP = [
-      { size: 'Studio / 1 room', one: '$190', both: '$238–$380', wrap: '$330–$473', crewOne: 2, crewBoth: 2, rental: 'a 10–12 ft rental truck or small container' },
-      { size: '1 bedroom', one: '$190–$238', both: '$333–$475', wrap: '$445–$635', crewOne: 2, crewBoth: 2, rental: 'a 10–12 ft rental truck or small container' },
-      { size: '2 bedrooms', one: '$285–$428', both: '$585–$845', wrap: '$745–$1,070', crewOne: 2, crewBoth: 3, rental: 'a 15–17 ft rental truck or mid-size container' },
-      { size: '3 bedrooms', one: '$390–$585', both: '$780–$1,170', wrap: '$1,105–$1,495', crewOne: 3, crewBoth: 3, rental: 'a 20–26 ft rental truck or large container' },
-      { size: '4+ bedrooms', one: '$585–$845', both: '$1,105–$1,625', wrap: '$1,470–$2,120', crewOne: 3, crewBoth: 3, rental: 'a 26 ft rental truck, a large container, or two trips' }
+      { size: 'Studio / 1 room', quoteSize: 'Studio / 1 room', crewOne: 2, crewBoth: 2, wrapFee: 45,  hrs: { one: [2, 2],     both: [2.5, 4],   wrap: [3, 4.5] },   rental: 'a 10–12 ft rental truck or small container' },
+      { size: '1 bedroom',       quoteSize: '1 Bedroom',       crewOne: 2, crewBoth: 2, wrapFee: 65,  hrs: { one: [2, 2.5],   both: [3.5, 5],   wrap: [4, 6] },     rental: 'a 10–12 ft rental truck or small container' },
+      { size: '2 bedrooms',      quoteSize: '2 Bedrooms',      crewOne: 2, crewBoth: 3, wrapFee: 95,  hrs: { one: [3, 4.5],   both: [4.5, 6.5], wrap: [5, 7.5] },   rental: 'a 15–17 ft rental truck or mid-size container' },
+      { size: '3 bedrooms',      quoteSize: '3 Bedrooms',      crewOne: 3, crewBoth: 3, wrapFee: 130, hrs: { one: [3, 4.5],   both: [6, 9],     wrap: [7.5, 10.5] }, rental: 'a 20–26 ft rental truck or large container' },
+      { size: '4+ bedrooms',     quoteSize: '4+ Bedrooms',     crewOne: 3, crewBoth: 3, wrapFee: 170, hrs: { one: [4.5, 6.5], both: [8.5, 12.5], wrap: [10, 15] },  rental: 'a 26 ft rental truck, a large container, or two trips' }
     ];
-    var hpJob = 'one';
+    var hpJob = 'one', hpWhen = 'standard', hpLastSig = '';
+    var hpAddons = { packing: false, unpacking: false };
+    var ACCESS = {
+      easy:   { label: 'Ground floor / elevator', add: 0,   note: 'Easy access keeps you toward the low end of the range.' },
+      stairs: { label: 'One flight of stairs',    add: 0.5, note: 'One flight of stairs adds about 30 minutes.' },
+      hard:   { label: 'Multiple flights',        add: 1,   note: 'Multiple flights or a long carry adds about an hour.' }
+    };
+    var HEAVY = { none: 0, few: 0.5, several: 1 };
+    var fmtHrs = function (h) { return (h % 1 === 0 ? h : h.toFixed(1)); };
+    var usd = function (n) { return '$' + Math.ceil(n).toLocaleString('en-US'); }; // ceil matches published table rounding
     var hpEstimate = function () {
       var idx = hpSize.value === '' ? -1 : parseInt(hpSize.value, 10);
       var price = $('#hp-price'), meta = $('#hp-meta'), crew = $('#hp-crew'),
-          rental = $('#hp-rental'), link = $('#hp-quote-link'), access = $('#hp-access');
+          rental = $('#hp-rental'), link = $('#hp-quote-link'),
+          accessEl = $('#hp-access'), heavyEl = $('#hp-heavy'),
+          sameNote = $('#hp-sameday-note');
+      if (sameNote) sameNote.hidden = hpWhen !== 'today';
       if (idx < 0 || !HP[idx]) {
         price.textContent = 'Select options above';
         crew.textContent = "Pick a home size and we'll size the crew.";
@@ -443,28 +464,84 @@
       }
       var row = HP[idx];
       var crewN = hpJob === 'one' ? row.crewOne : row.crewBoth;
-      var rate = crewN === 3 ? 130 : 95;
-      price.textContent = row[hpJob];
-      var accessNote = access && access.value === 'hard'
-        ? 'Multiple flights or a long carry usually pushes toward the top of the range.'
-        : (access && access.value === 'stairs' ? 'One flight of stairs adds a little time — expect the middle of the range.' : 'Easy access keeps you toward the low end of the range.');
-      meta.textContent = 'Crew of ' + crewN + ' · $' + rate + '/hr · 2-hour minimum · blankets, shrink wrap & equipment included · $0 fuel/mileage fees. ' + accessNote;
-      crew.textContent = 'Crew of ' + crewN + (crewN === 3 ? ' — right-sized for this home so the job finishes in one pass.' : ' — right-sized for this home size.');
+      var sameDay = hpWhen === 'today';
+      var rate = sameDay ? (crewN === 3 ? 155 : 115) : (crewN === 3 ? 130 : 95);
+      var access = ACCESS[accessEl ? accessEl.value : 'easy'] || ACCESS.easy;
+      var heavy = heavyEl ? heavyEl.value : 'none';
+      // Packing/unpacking scale with home size: +0.5 hr (studio) to +2.5 hrs (4+ bdrm) each.
+      var packAdd = (hpAddons.packing ? 0.5 * (idx + 1) : 0) + (hpAddons.unpacking ? 0.5 * (idx + 1) : 0);
+      var extra = access.add + (HEAVY[heavy] || 0) + packAdd;
+      var loHrs = Math.max(2, row.hrs[hpJob][0] + extra);
+      var hiHrs = Math.max(loHrs, row.hrs[hpJob][1] + extra);
+      var fee = hpJob === 'wrap' ? row.wrapFee : 0;
+      var lo = loHrs * rate + fee, hi = hiHrs * rate + fee;
+      var priceText = lo === hi ? usd(lo) : usd(lo) + '–' + usd(hi);
+      var hrsText = loHrs === hiHrs ? fmtHrs(loHrs) + ' hrs' : fmtHrs(loHrs) + '–' + fmtHrs(hiHrs) + ' hrs';
+      price.textContent = priceText;
+      var extras = [];
+      if (hpAddons.packing) extras.push('packing');
+      if (hpAddons.unpacking) extras.push('unpacking');
+      if (heavy === 'few') extras.push('a few heavy pieces (+~30 min)');
+      if (heavy === 'several') extras.push('heavy/specialty items (+~1 hr)');
+      meta.textContent = 'Crew of ' + crewN + ' · approx. ' + hrsText + ' · $' + rate + '/hr' +
+        (sameDay ? ' (same-day)' : '') + ' · 2-hour minimum, then 30-minute increments' +
+        (fee ? ' · Full Wrap supplies $' + fee + ' flat included above' : ' · blankets, shrink wrap & equipment included') +
+        ' · $0 fuel/mileage fees. ' + access.note +
+        (extras.length ? ' Includes ' + extras.join(', ') + '.' : '') +
+        ' Labor only — you provide the truck or container. Estimate only, not a binding quote; your exact rate is confirmed before work begins.';
+      crew.textContent = 'Crew of ' + crewN + (crewN === 3
+        ? ' — right-sized for this home so the job finishes in one pass.'
+        : ' — right-sized for this home size.') +
+        (heavy === 'several' && crewN === 2 ? ' With several heavy/specialty items we may recommend a 3rd mover on your exact quote.' : '');
       rental.textContent = 'Rental guidance: most ' + row.size.toLowerCase() + ' moves fit ' + row.rental + '. You choose and book the rental; we plan the load around it.';
-      var svcs = hpJob === 'one' ? 'Loading' : (hpJob === 'wrap' ? 'Loading,Unloading,Full Wrap' : 'Loading,Unloading');
-      trackEvent('estimate_view', { home_size: row.size, job_type: hpJob, estimate: row[hpJob] });
-      link.href = 'quote.html?services=' + encodeURIComponent(svcs) +
-        '&home_size=' + encodeURIComponent(row.size.replace('Studio / 1 room', 'Studio / 1 room')) +
-        '&estimate=' + encodeURIComponent(row[hpJob] + ' (' + crewN + '-person crew)');
+      var svcs = hpJob === 'one' ? ['Loading'] : (hpJob === 'wrap' ? ['Loading', 'Unloading', 'Full Wrap'] : ['Loading', 'Unloading']);
+      if (hpAddons.packing) svcs.push('Packing');
+      if (hpAddons.unpacking) svcs.push('Unpacking');
+      var estText = priceText + ' (' + crewN + '-person crew, ' + hrsText +
+        (fee ? ', Full Wrap incl. $' + fee + ' supplies' : '') +
+        (sameDay ? ', same-day rate' : '') +
+        (extras.length ? ', incl. ' + extras.join(', ') : '') + ')';
+      var qp = new URLSearchParams({
+        services: svcs.join(','),
+        home_size: row.quoteSize,
+        access: access.label,
+        estimate: estText
+      });
+      if (sameDay) qp.set('when', 'today');
+      if (heavy !== 'none') qp.set('notes', 'Heavy/specialty items: ' + (heavy === 'several' ? 'several (piano/safe/hot tub type)' : 'a few heavy pieces') + ' — from online estimator.');
+      link.href = 'quote.html?' + qp.toString();
+      // Fire once per distinct selection, not on every re-render.
+      var sig = [idx, hpJob, accessEl && accessEl.value, heavy, hpWhen, hpAddons.packing, hpAddons.unpacking].join('|');
+      if (sig !== hpLastSig) {
+        hpLastSig = sig;
+        trackEvent('estimate_view', { home_size: row.size, job_type: hpJob, estimate: priceText });
+      }
     };
     window.__hpEstimate = hpEstimate;
     on(hpSize, 'change', hpEstimate);
     on($('#hp-access'), 'change', hpEstimate);
+    on($('#hp-heavy'), 'change', hpEstimate);
     $$('.hp-job').forEach(function (b) {
       on(b, 'click', function () {
         $$('.hp-job').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
         b.setAttribute('aria-pressed', 'true');
         hpJob = b.dataset.job;
+        hpEstimate();
+      });
+    });
+    $$('.hp-addon').forEach(function (b) {
+      on(b, 'click', function () {
+        var k = b.dataset.addon;
+        hpAddons[k] = !hpAddons[k];
+        b.setAttribute('aria-pressed', hpAddons[k] ? 'true' : 'false');
+        hpEstimate();
+      });
+    });
+    $$('.hp-when').forEach(function (b) {
+      on(b, 'click', function () {
+        $$('.hp-when').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        hpWhen = b.dataset.when;
         hpEstimate();
       });
     });

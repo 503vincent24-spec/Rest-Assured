@@ -567,7 +567,7 @@
 
     <div class="estimator" id="estimator" style="margin-top:2.4rem;">
       <h3>Instant estimator</h3>
-      <p style="color:var(--cream-dim);">Pick your home size and what you need. The range matches the table above.</p>
+      <p style="color:var(--cream-dim);">Pick your home size and what you need. Base ranges match the table above; packing, heavy items, and access adjust the hours. Labor only — you provide the truck or container. Estimate, not a binding quote.</p>
       <div class="est-grid">
         <div class="est-group"><label for="hp-size">Home size</label>
           <select id="hp-size">
@@ -588,6 +588,23 @@
           </select></div>
         <div class="est-group"><label>Crew recommendation</label>
           <p id="hp-crew" style="margin:.4rem 0 0;">Pick a home size and we'll size the crew.</p></div>
+        <div class="est-group"><label>Add packing help?</label>
+          <div class="toggle-row" role="group" aria-label="Packing help">
+            <button type="button" class="chip hp-addon" data-addon="packing" aria-pressed="false">Packing</button>
+            <button type="button" class="chip hp-addon" data-addon="unpacking" aria-pressed="false">Unpacking</button>
+          </div></div>
+        <div class="est-group"><label for="hp-heavy">Heavy / specialty items</label>
+          <select id="hp-heavy">
+            <option value="none">None — standard furniture</option>
+            <option value="few">A few heavy pieces (sofa bed, dressers)</option>
+            <option value="several">Several / specialty (piano, safe, hot tub)</option>
+          </select></div>
+        <div class="est-group"><label>When?</label>
+          <div class="toggle-row" role="group" aria-label="Timing">
+            <button type="button" class="chip hp-when" data-when="standard" aria-pressed="true">Future date</button>
+            <button type="button" class="chip hp-when" data-when="today" aria-pressed="false">Today — same-day</button>
+          </div>
+          <p class="est-meta" id="hp-sameday-note" hidden style="margin:.5rem 0 0;">Same-day rate applies when a crew is free — call or text <a href="tel:+19713020120">(971) 302-0120</a> by 12 pm to confirm.</p></div>
       </div>
       <div class="est-result" aria-live="polite">
         <div class="est-price metal-text" id="hp-price">Select options above</div>
