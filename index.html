@@ -383,6 +383,61 @@
 <meta name="theme-color" content="#0E0E10">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+.hp-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hp-hero{background:#0c0b09;color:#faf8f2;padding:34px 0 40px;font-family:Barlow,system-ui,sans-serif}
+.hp-hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:36px;align-items:start}
+.hp-kicker{display:inline-block;border:1px solid #c9a227;color:#e3bc3f;border-radius:999px;padding:5px 14px;font-weight:700;letter-spacing:.08em;font-size:.8rem;text-transform:uppercase}
+.hp-hero h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:clamp(2.6rem,5.2vw,4.3rem);line-height:.98;text-transform:uppercase;margin:14px 0 12px}
+.hp-hero h1 span{color:#e3bc3f}
+.hp-lede{font-size:1.12rem;line-height:1.5;color:#e8e2d2;max-width:36rem;margin:0 0 18px}
+.hp-rates{display:flex;gap:14px;flex-wrap:wrap}
+.hp-rate{border:1px solid #c9a227;border-radius:14px;padding:10px 22px;display:flex;flex-direction:column}
+.hp-rate strong{font-family:"Barlow Condensed",sans-serif;font-size:2rem;color:#e3bc3f;line-height:1}
+.hp-rate span{color:#e8e2d2;font-weight:600}
+.hp-note{color:#cfc7ae;margin:12px 0 6px}
+.hp-towns-line{margin:0 0 18px;color:#e8e2d2}
+.hp-towns-line a{color:#e3bc3f;font-weight:700}
+.hp-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hp-ctas-center{justify-content:center}
+.hp-btn{display:inline-block;border-radius:999px;padding:14px 28px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.hp-btn-gold{background:#c9a227;color:#161410}
+.hp-btn-gold:hover{background:#e3bc3f}
+.hp-btn-outline{border:2px solid #c9a227;color:#faf8f2}
+.hp-meta{color:#a99f83;margin:14px 0 0;font-size:.95rem}
+.hp-panel{background:#1e1b15;border:1px solid #3a3423;border-radius:18px;padding:22px 24px}
+.hp-panel h2{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#e3bc3f;margin:0 0 12px;font-size:1.4rem}
+.hp-panel h3{margin:14px 0 6px;font-size:1rem;text-transform:uppercase;letter-spacing:.05em}
+.hp-panel ul{margin:0;padding-left:20px;line-height:1.55;color:#e8e2d2}
+.hp-panel p{color:#cfc7ae;line-height:1.5;margin:16px 0 0}
+.hp-section{padding:52px 0;font-family:Barlow,system-ui,sans-serif;color:#1a1710}
+.hp-cream{background:#faf8f2}
+.hp-dark{background:#0c0b09;color:#faf8f2}
+.hp-section h2,.hp-final h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:clamp(2rem,4vw,3rem);text-transform:uppercase;line-height:1.02;margin:6px 0 14px}
+.hp-eyebrow{color:#8a6d1f;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0}
+.hp-dark .hp-eyebrow{color:#e3bc3f}
+.hp-sub{max-width:44rem;line-height:1.55;font-size:1.05rem}
+.hp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+.hp-cards article{background:#fff;border:1px solid #e4dcc4;border-radius:16px;padding:20px;line-height:1.55}
+.hp-dark .hp-cards article{background:#1e1b15;border-color:#3a3423;color:#e8e2d2}
+.hp-cards article>span{display:inline-flex;width:34px;height:34px;border-radius:50%;background:#c9a227;color:#161410;font-weight:700;align-items:center;justify-content:center}
+.hp-cards h3{margin:10px 0 6px}
+.hp-cards a{color:#8a6d1f;font-weight:700}
+.hp-price-cards strong{font-family:"Barlow Condensed",sans-serif;font-size:2.2rem;color:#e3bc3f;display:block}
+.hp-price-cards .hp-highlight{border-color:#c9a227;box-shadow:0 0 0 1px #c9a227 inset}
+.hp-chips{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.hp-chips span{border:1px solid #c9bfa0;border-radius:999px;padding:7px 16px;font-weight:600;background:#fff}
+.hp-chips .hp-hub{background:#c9a227;border-color:#c9a227;color:#161410}
+.hp-section details{background:#fff;border:1px solid #e4dcc4;border-radius:12px;padding:14px 18px;margin:10px 0;line-height:1.55}
+.hp-section summary{font-weight:700;cursor:pointer}
+.hp-final{background:#0c0b09;color:#faf8f2;text-align:center;padding:56px 0;font-family:Barlow,system-ui,sans-serif}
+.hp-final h2 span{color:#e3bc3f}
+.hp-final p{color:#e8e2d2}
+@media(max-width:760px){.hp-hero-grid{grid-template-columns:1fr}.hp-hero{padding:24px 0 32px}.hp-btn{flex:1;text-align:center}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -414,158 +469,56 @@
   </div>
 </header>
 <main id="main">
-
-<section class="hero">
-  <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">Salem &amp; Portland Metro moving labor</span>
-      <h1>Moving labor in <span class="metal-text">Salem, Oregon</span></h1>
-      <p class="lede">You arrange the truck, trailer, or container. We provide the trained crew for loading, unloading, packing, unpacking, and furniture assembly — done carefully and on time.</p>
-      <div class="price-chip"><strong class="metal-text">$95/hr</strong> <span>· 2 movers · flat rate · 2-hour minimum</span></div>
-      <p><strong>What do you have?</strong></p>
-      <div class="scenario-chips" role="group" aria-label="What do you have for us to load?">
-        <button type="button" class="chip scenario-chip" data-scenario="Rental truck" aria-pressed="false">Rental truck</button>
-        <button type="button" class="chip scenario-chip" data-scenario="PODS / container" aria-pressed="false">PODS / container</button>
-        <button type="button" class="chip scenario-chip" data-scenario="Storage unit" aria-pressed="false">Storage unit</button>
-        <button type="button" class="chip scenario-chip" data-scenario="Heavy furniture only" aria-pressed="false">Heavy furniture only</button>
-      </div>
-      <form class="quote-start" action="quote.html" method="get" aria-label="Start your quote">
-        <h2>Start your quote — from <span class="start-price metal-text">$190</span></h2>
-        <p class="microcopy" style="margin-top:0;">Two fields now, the rest takes a minute. No spam, no obligation.</p>
-        <div class="quote-start-grid">
-          <div><label for="qs-from">Moving from</label><input type="text" id="qs-from" name="pickup" placeholder="Town or address" autocomplete="off"></div>
-          <div><label for="qs-to">Moving to</label><input type="text" id="qs-to" name="destination" placeholder="Town or address" autocomplete="off"></div>
-          <div style="align-self:end;"><button type="submit" class="btn btn-primary">Get My Quote</button></div>
-        </div>
-        <input type="hidden" name="scenario" id="qs-scenario" value="">
-        <p class="microcopy">Prefer to talk? <a href="tel:+19713020120" style="color:var(--gold-bright);font-weight:700;">Call (971) 302-0120</a> or <a href="sms:+19713020120" style="color:var(--gold-bright);font-weight:700;">text us</a> — open every day 7am–7pm.</p>
-      </form>
-      <div class="trust-row">
-        <span>Registered Oregon LLC</span><span>Locally owned</span><span>Flat hourly pricing</span><span>No hidden fees</span>
-      </div>
-    </div>
-    <figure class="hero-photo">
-      <img src="assets/photos/job-full-wrap.jpg" alt="Furniture padded with moving blankets and sealed in stretch wrap, loaded by the Rest Assured crew" width="800" height="600">
-      <figcaption>Full Wrap on a real job: every piece padded with blankets and sealed in stretch wrap before it moves.</figcaption>
-    </figure>
+<section class="hp-hero">
+ <div class="hp-wrap hp-hero-grid">
+  <div>
+   <span class="hp-kicker">Labor-only moving help · Open daily 7 AM–7 PM</span>
+   <h1>You bring the truck. <span>We bring the crew.</span></h1>
+   <p class="hp-lede">Rest Assured is labor-only: you provide the truck, trailer, or container — rental, borrowed, or a storage pod — and our movers handle the loading, unloading, packing, and heavy lifting.</p>
+   <div class="hp-rates">
+    <div class="hp-rate"><strong>$95/hr</strong><span>2 movers</span></div>
+    <div class="hp-rate"><strong>$130/hr</strong><span>3 movers</span></div>
+   </div>
+   <p class="hp-note">2-hour minimum. Same-day help $115/hr (2 movers) or $155/hr (3 movers) when a crew is free.</p>
+   <p class="hp-towns-line">Serving Salem, Portland &amp; 23 more Oregon towns — 25 total. <a href="#areas">See all 25 towns</a></p>
+   <div class="hp-ctas">
+    <a class="hp-btn hp-btn-gold" href="quote.html">Get a free quote →</a>
+    <a class="hp-btn hp-btn-outline" href="tel:+19713020120">Call/text 971-302-0120</a>
+   </div>
+   <p class="hp-meta">Registered Oregon LLC · Daily 7 AM–7 PM · Blankets, shrink wrap &amp; equipment included</p>
   </div>
+  <aside class="hp-panel" aria-label="Who provides what">
+   <h2>Who provides what</h2>
+   <h3>You provide</h3>
+   <ul><li>Truck, trailer, PODS, or container</li><li>Rental reservation, if renting</li><li>Driving — your vehicle stays in your hands</li></ul>
+   <h3>We provide</h3>
+   <ul><li>2- or 3-mover crew</li><li>Loading &amp; unloading</li><li>Packing &amp; unpacking help</li><li>Heavy-item and furniture moving</li></ul>
+   <p>We don't provide or drive a vehicle — that's what keeps the price at $95/hr instead of full-service moving rates.</p>
+  </aside>
+ </div>
 </section>
 
-<section class="proof-band" aria-label="Why customers choose Rest Assured">
-  <div class="container">
-    <div class="proof-grid">
-      <div class="proof-item"><strong>Registered Oregon LLC</strong><span>Salem-based, locally owned</span></div>
-      <div class="proof-item"><strong>Flat hourly pricing</strong><span>$95/hr · 2 movers · no surprises</span></div>
-      <div class="proof-item"><strong>Wrapping included</strong><span>Blankets &amp; shrink wrap on every job</span></div>
-      <div class="proof-item"><strong>Rate in writing</strong><span>Confirmed before work begins</span></div>
-      <div class="proof-item"><strong>Open daily 7–7</strong><span>Call or text (971) 302-0120</span></div>
-    </div>
+<section class="hp-section hp-cream" id="how">
+ <div class="hp-wrap">
+  <p class="hp-eyebrow">How it works</p><h2>Three steps, no surprises</h2>
+  <div class="hp-cards">
+   <article><span>1</span><h3>Get your quote</h3><p>Tell us your date, towns, and what's moving — free quote form or call/text, daily 7 AM–7 PM. Flat hourly rate back in writing.</p></article>
+   <article><span>2</span><h3>Line up your truck</h3><p>Rent, borrow, or have a container dropped off. You choose and book it; we plan the load around it.</p></article>
+   <article><span>3</span><h3>We do the lifting</h3><p>Crew loads, unloads, and places furniture room by room. Hourly, 2-hour minimum — you pay for the time used.</p></article>
   </div>
+ </div>
 </section>
 
-<section class="review-cta" id="reviews" aria-labelledby="reviews-heading">
-  <p class="review-cta__eyebrow">Customer reviews</p>
-  <h2 id="reviews-heading">Moved with us? Tell Salem how we did.</h2>
-  <p>We're a small, locally owned crew, and honest reviews are how
-  neighbors find us. If we helped with your move, a short review on
-  Yelp means a lot — good or bad, we read every one.</p>
-  <p class="review-cta__buttons">
-    <a class="btn btn-primary" href="https://www.yelp.com/biz/rest-assured-moving-salem"
-       target="_blank" rel="noopener">Review us on Yelp</a>
-    <!-- Add the Google button here once the listing verifies and the
-         review link is generated. Do not publish a placeholder link. -->
-  </p>
-  <p class="review-cta__note">References from past jobs are available
-  on request — just ask.</p>
-</section>
-
-<section class="section" id="services" aria-labelledby="services-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">What we do</span>
-      <h2 id="services-heading">Labor-only moving help, start to finish</h2>
-      <p class="lede">We don't own trucks and we don't haul freight. What we provide is the trained, careful crew that handles everything else — so moving day doesn't collapse at 9am.</p>
-    </div>
-    <div class="grid-3">
-      <article class="card"><span class="svc-num">01 · LOADING</span><h3>Loading Services</h3><p>Strategic, careful loading of your rental truck, trailer, POD, or container — furniture wrapped, space maximized.</p><a class="learn-more" href="services.html#loading">Learn more →</a></article>
-      <article class="card"><span class="svc-num">02 · UNLOADING</span><h3>Unloading Services</h3><p>We unload at your new address and place every box and piece of furniture where you want it — room by room.</p><a class="learn-more" href="services.html#unloading">Learn more →</a></article>
-      <article class="card"><span class="svc-num">03 · PACKING</span><h3>Packing Services</h3><p>Full or partial pack-outs with the right materials — specialty handling for fragile items, dishware, and artwork.</p><a class="learn-more" href="services.html#packing">Learn more →</a></article>
-      <article class="card"><span class="svc-num">04 · UNPACKING</span><h3>Unpacking Services</h3><p>We unpack boxes, place items in cabinets and closets, and remove all packing debris so you can settle in fast.</p><a class="learn-more" href="services.html#unpacking">Learn more →</a></article>
-      <article class="card"><span class="svc-num">05 · ASSEMBLY</span><h3>Furniture Assembly</h3><p>Beds, bookshelves, tables, and sectionals assembled correctly — hardware bagged, labeled, and nothing left over. Assembly on its own starts at $190.</p><a class="learn-more" href="services.html#assembly">Learn more →</a></article>
-      <article class="card"><span class="svc-num">06 · DISASSEMBLY</span><h3>Furniture Disassembly</h3><p>Large pieces taken apart before your move so they fit safely through doorways and into your truck or container.</p><a class="learn-more" href="services.html#disassembly">Learn more →</a></article>
-    </div>
-    <div class="grid-2" style="margin-top:1.4rem;">
-      <article class="card card-navy"><span class="badge">Storage units</span><h3>Storage Unit Loading &amp; Unloading</h3><p>We meet you at your storage unit and do the heavy lifting there — loading your unit, unloading it, or reorganizing what's inside. You drive between locations; we bring the crew, the blankets, and the stacking plan.</p><a class="learn-more" href="services.html#storage" style="color:var(--gold-bright);">Learn more →</a></article>
-      <article class="card card-navy"><span class="badge">Senior moves</span><h3>Senior Downsizing Help</h3><p>Patient, careful labor for downsizing moves — packing fragile keepsakes, loading the truck or container you arranged, and placing furniture so the new home feels settled from day one. Family members are welcome to direct placement room by room.</p><a class="learn-more" href="quote.html" style="color:var(--gold-bright);">Plan a downsizing move →</a></article>
-    </div>
+<section class="hp-section hp-dark" id="prices">
+ <div class="hp-wrap">
+  <p class="hp-eyebrow">Simple hourly pricing</p><h2>What most moves actually cost</h2>
+  <p class="hp-sub">2 movers handles most apartments and smaller homes. 3 movers for bigger homes, heavy furniture, and stairs — often fewer total hours.</p>
+  <div class="hp-cards hp-price-cards">
+   <article class="hp-highlight"><h3>2 movers</h3><strong>$95/hour</strong><p>Our most-booked crew. Right for studios, apartments, and smaller homes.</p></article>
+   <article><h3>3 movers</h3><strong>$130/hour</strong><p>More hands for bigger homes, heavy furniture, and long carries.</p></article>
+   <article><h3>Good to know</h3><p>2-hour minimum, then billed for time worked. Same-day $115/$155 when a crew is free — call or text by 12 pm. No fuel or mileage fees.</p></article>
   </div>
-</section>
-
-<section class="section section-dark" aria-labelledby="labor-only-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Important — read this first</span>
-      <h2 id="labor-only-heading">We provide the crew, <span class="metal-text">not the truck.</span></h2>
-      <p class="lede">Rest Assured Moving LLC is a moving labor company. We do not own or operate moving trucks, and we don't provide transportation between locations. You arrange your own truck rental, trailer, PODS, or container — and you keep control of that cost. Labor-only help usually costs less than booking a full-service moving company.</p>
-    </div>
-    <div class="grid-2">
-      <div class="card card-navy"><h3>We bring</h3><ul class="checklist">
-        <li>A trained crew sized to your job</li>
-        <li>Moving blankets, shrink wrap, and straps</li>
-        <li>Dollies and furniture-assembly tools</li>
-        <li>A load plan: heavy items low, fragile items protected</li>
-        <li>A walkthrough before we leave — the clock stops at sign-off</li>
-      </ul></div>
-      <div class="card card-navy"><h3>You provide</h3><ul class="checklist">
-        <li>The rental truck, trailer, PODS, or container</li>
-        <li>Parking and building access at both ends</li>
-        <li>Boxes packed and labeled (unless you book packing)</li>
-        <li>Elevator or loading-dock reservations, if your building needs them</li>
-        <li>Your call on where furniture goes in the new home</li>
-      </ul></div>
-    </div>
-    <p style="margin-top:1.6rem;"><strong>Typical jobs we handle:</strong> loading a U-Haul, Penske, or Budget rental truck · loading or unloading a PODS or moving container · help at both ends of a move · full or partial packing · unpacking and settling in · furniture assembly only — no move required.</p>
-  </div>
-</section>
-
-<section class="section" id="prices" aria-labelledby="prices-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Upfront pricing</span>
-      <h2 id="prices-heading">What most moves actually cost</h2>
-      <p class="lede">Real price ranges at our flat hourly rate: $95/hr for 2 movers, $130/hr for 3. Blankets, shrink wrap, and equipment included. No fuel or mileage fees.</p>
-    </div>
-    <div class="compare-strip" style="margin-bottom:2.2rem;">
-      <div class="compare-card ours"><span class="badge">Rest Assured labor</span><div class="big-price metal-text">$95/hr</div><p>2 movers, flat rate. You rent the truck or container at the price you choose — that cost stays yours to control.</p></div>
-      <div class="compare-vs">vs</div>
-      <div class="compare-card"><span class="badge badge-outline-light">Published Salem rates</span><div class="big-price">$170+/hr</div><p>What big-company labor crews and full-service truck crews publish in the Salem area (checked Dec 2026). Same careful loading, very different hourly rate.</p></div>
-    </div>
-    <table class="price-table" aria-label="Typical labor cost by home size">
-      <thead><tr><th>Home size</th><th>Load or unload</th><th>Load and unload</th><th>Both ends + Full Wrap</th></tr></thead>
-      <tbody><tr><td><strong>Studio / 1 room</strong></td>
-<td><strong>$190</strong><br>2 movers</td>
-<td><strong>$238–$380</strong><br>2 movers</td>
-<td><strong>$330–$473</strong><br>2 movers · $45 supplies</td></tr>
-<tr><td><strong>1 bedroom</strong></td>
-<td><strong>$190–$238</strong><br>2 movers</td>
-<td><strong>$333–$475</strong><br>2 movers</td>
-<td><strong>$445–$635</strong><br>2 movers · $65 supplies</td></tr>
-<tr><td><strong>2 bedrooms</strong></td>
-<td><strong>$285–$428</strong><br>2 movers</td>
-<td><strong>$585–$845</strong><br>3 movers</td>
-<td><strong>$745–$1,070</strong><br>3 movers · $95 supplies</td></tr>
-<tr><td><strong>3 bedrooms</strong></td>
-<td><strong>$390–$585</strong><br>3 movers</td>
-<td><strong>$780–$1,170</strong><br>3 movers</td>
-<td><strong>$1,105–$1,495</strong><br>3 movers · $130 supplies</td></tr>
-<tr><td><strong>4+ bedrooms</strong></td>
-<td><strong>$585–$845</strong><br>3 movers</td>
-<td><strong>$1,105–$1,625</strong><br>3 movers</td>
-<td><strong>$1,470–$2,120</strong><br>3 movers · $170 supplies</td></tr></tbody>
-    </table>
-    <p style="margin-top:1rem;">Stairs, long carries, packing, and assembly add time. Full Wrap pads every piece of furniture with moving blankets and seals it in stretch wrap — wrapping time at the hourly rate plus the flat supply fee shown. Available when we load and unload. Same-day service: $115/hr (2 movers) / $155/hr (3) when a crew is free — call or text by 12 pm.</p>
-
-    <div class="estimator" id="estimator" style="margin-top:2.4rem;">
+  <div class="estimator" id="estimator" style="margin-top:2.4rem;">
       <h3>Instant estimator</h3>
       <p style="color:var(--cream-dim);">Pick your home size and what you need. Base ranges match the table above; packing, heavy items, and access adjust the hours. Labor only — you provide the truck or container. Estimate, not a binding quote.</p>
       <div class="est-grid">
@@ -613,138 +566,76 @@
         <div style="margin-top:1rem;"><a class="btn btn-primary" id="hp-quote-link" href="quote.html">Get My Exact Quote</a> <a class="btn btn-outline-light" href="estimate.html">Detailed estimator</a></div>
       </div>
     </div>
-  </div>
+ </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="how-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">The process</span>
-      <h2 id="how-heading">Three steps to a calmer moving day</h2>
-    </div>
-    <div class="grid-3">
-      <article class="card"><span class="svc-num">STEP 1</span><h3>Request a free quote</h3><p>Tell us your move date, home size, and which services you need. We respond with a flat hourly rate within one business day — no obligation.</p></article>
-      <article class="card"><span class="svc-num">STEP 2</span><h3>We size the right crew</h3><p>We match the number of movers to your job — no padding the crew to inflate hours, no under-staffing that drags the job out. Transparent from the start.</p></article>
-      <article class="card"><span class="svc-num">STEP 3</span><h3>We show up and check it off</h3><p>Our crew arrives on time, works your manifest item by item, and does a walkthrough at the end to make sure nothing's been missed.</p></article>
-    </div>
-    <h3 style="margin:2.6rem 0 1.2rem;">How move day runs</h3>
-    <div class="timeline">
-      <div class="stage"><span class="stage-num">1</span><h3>Walkthrough</h3><p>We walk the home with you, note fragile pieces, and plan the load order.</p></div>
-      <div class="stage"><span class="stage-num">2</span><h3>Prep &amp; disassemble</h3><p>Furniture wrapped in blankets or shrink wrap; beds and tables taken apart, hardware bagged and labeled.</p></div>
-      <div class="stage"><span class="stage-num">3</span><h3>Load</h3><p>Heaviest items low and over the axle, tight tiers, no wasted cubic feet in your truck or container.</p></div>
-      <div class="stage"><span class="stage-num">4</span><h3>Secure</h3><p>Everything strapped and braced so nothing shifts on the road. You drive; the load rides the way we packed it.</p></div>
-      <div class="stage"><span class="stage-num">5</span><h3>Unload &amp; place</h3><p>Boxes to labeled rooms, furniture reassembled and placed, then a walkthrough before we leave.</p></div>
-    </div>
-    <div class="grid-2" style="margin-top:2.4rem;">
-      <article class="card"><h3>Friends + a rental truck</h3><ul class="xlist">
-        <li>Random stacking — heavy boxes on top of fragile ones</li>
-        <li>Blankets and straps are whatever someone remembered</li>
-        <li>Second trips when the load doesn't fit</li>
-        <li>Sore backs, strained friendships, and a long day</li>
-      </ul></article>
-      <article class="card card-navy"><h3>A Rest Assured crew</h3><ul class="checklist">
-        <li>Planned load: weight low, tiers tight, space maximized</li>
-        <li>Every furniture piece wrapped before it moves</li>
-        <li>Crew sized to the job, done in one pass</li>
-        <li>Rate in writing, walkthrough sign-off at the end</li>
-      </ul></article>
-    </div>
+<section class="hp-section hp-cream" id="services">
+ <div class="hp-wrap">
+  <p class="hp-eyebrow">What we do</p><h2>What the crew helps with</h2>
+  <div class="hp-cards">
+   <article><h3>Loading &amp; unloading</h3><p>Rental trucks, trailers, PODS, and containers — furniture wrapped, space maximized, load strapped tight.</p><a href="services.html">Learn more →</a></article>
+   <article><h3>Packing &amp; unpacking</h3><p>Full or partial pack-outs, fragile items handled with care, unpacking and placement at the new home.</p><a href="services.html">Learn more →</a></article>
+   <article><h3>Heavy items</h3><p>Pianos, safes, big sectionals, appliances — in-home or onto your truck or container.</p><a href="quote.html">Get a quote →</a></article>
+   <article><h3>In-home rearranging</h3><p>Room to room, up or down stairs, remodel and flooring moves — no truck needed.</p><a href="quote.html">Get a quote →</a></article>
+   <article><h3>Storage unit help</h3><p>We meet you at your storage unit and load, unload, or reorganize there. You drive between locations; we bring the crew.</p><a href="services.html#storage">Learn more →</a></article>
+   <article><h3>Same-day help</h3><p>Crew fell through or truck's already rented? If a crew is free, same-day rates are $115/$155 — call or text by 12 pm.</p><a href="tel:+19713020120">Call/text →</a></article>
   </div>
+ </div>
 </section>
 
-<section class="section" id="recent-loads" aria-labelledby="loads-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Recent loads</span>
-      <h2 id="loads-heading">Real trucks we've loaded</h2>
-      <p class="lede">Every truck here was the customer's own rental. You bring the truck; we pad it, pack it tight, and strap it so nothing shifts on the road.</p>
-    </div>
-    <div class="photo-grid">
-      <figure class="photo-card"><img src="assets/photos/job-full-wrap.jpg" alt="Dressers padded with blankets and sealed in stretch wrap inside a rental truck" loading="lazy"><figcaption><strong>Full Wrap.</strong> Dressers padded with blankets and sealed in stretch wrap; chairs padded and stacked.</figcaption></figure>
-      <figure class="photo-card"><img src="assets/photos/job-sofa-mattress.jpg" alt="Mattress sealed in a protective bag inside a loaded rental truck" loading="lazy"><figcaption><strong>Bagged and strapped.</strong> Mattress sealed in a bag and tied off before the sofa goes in.</figcaption></figure>
-      <figure class="photo-card"><img src="assets/photos/job-wrapped-furniture.jpg" alt="Wrapped furniture loaded first with boxes stacked low and tight" loading="lazy"><figcaption><strong>Wrapped, then boxed in.</strong> Furniture sealed and loaded first, boxes stacked low and tight.</figcaption></figure>
-      <figure class="photo-card"><img src="assets/photos/job-wall-of-bins.jpg" alt="Bins and bags packed floor to ceiling in a rental truck" loading="lazy"><figcaption><strong>Floor to ceiling.</strong> Bins and bags packed in tight so nothing slides around.</figcaption></figure>
-      <figure class="photo-card"><img src="assets/photos/job-tight-load.jpg" alt="Drawers and bins stacked in a solid wall inside a truck" loading="lazy"><figcaption><strong>Every cubic foot used.</strong> Drawers and bins stacked in a solid wall.</figcaption></figure>
-      <figure class="photo-card"><img src="assets/photos/job-cabinet-ramp.jpg" alt="Tall cabinet wrapped and standing upright at a truck ramp" loading="lazy"><figcaption><strong>Heavy pieces secured.</strong> Tall cabinet standing upright and wrapped, gear ready at the ramp.</figcaption></figure>
-    </div>
+<section class="hp-section" id="areas">
+ <div class="hp-wrap">
+  <p class="hp-eyebrow">Where we work</p><h2>Serving 25 Oregon towns</h2>
+  <p class="hp-sub">From Salem up the I-5 corridor to Portland, plus the coast and valley towns around us. Same flat hourly rate in every town — no location surcharges, no mileage fees inside our service area.</p>
+  <div class="hp-chips">
+   <span class="hp-hub">Salem</span><span class="hp-hub">Portland</span><span>Keizer</span><span>Woodburn</span><span>Wilsonville</span><span>Tigard</span><span>Beaverton</span><span>Gresham</span><span>Hillsboro</span><span>Milwaukie</span><span>Oregon City</span><span>Clackamas</span><span>Lake Oswego</span><span>Troutdale</span><span>Sheridan</span><span>Forest Grove</span><span>Silverton</span><span>Lincoln City</span><span>Dallas</span><span>Molalla</span><span>Aurora</span><span>Albany</span><span>Jefferson</span><span>Corvallis</span><span>Lebanon</span>
   </div>
+  <p>Near one of the 25? <a href="service-area.html">See the full service area</a> or call/text <a href="tel:+19713020120">971-302-0120</a>.</p>
+ </div>
 </section>
 
-<section class="section section-dark" aria-labelledby="promise-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">The Rest Assured promise</span>
-      <h2 id="promise-heading">Four things you can hold us to</h2>
-    </div>
-    <div class="grid-4">
-      <article class="card card-navy"><h3>Your rate, in writing</h3><p>We confirm your hourly rate and crew size before the job. That rate is the rate on your invoice.</p></article>
-      <article class="card card-navy"><h3>Reply within 1 business day</h3><p>Usually much sooner. Call or text for the fastest answer — open every day 7am–7pm.</p></article>
-      <article class="card card-navy"><h3>Everything wrapped</h3><p>Furniture goes into blankets or shrink wrap before it moves, every time, at no extra cost.</p></article>
-      <article class="card card-navy"><h3>Walkthrough before we leave</h3><p>We check every room with you at the end. The clock stops once you've signed off.</p></article>
-    </div>
-    <div class="grid-2" style="margin-top:1.4rem;">
-      <article class="card card-navy"><h3>Labor specialists, not generalists</h3><p>We focus exclusively on the physical work of moving. No trucks to upsell, no fuel surcharges to add, no incentive to rush or cut corners.</p></article>
-      <article class="card card-navy"><h3>Flexible — book what you actually need</h3><p>Loading only. Unloading only. Assembly only. One end of a move or both. We fit around your situation, not the other way around.</p></article>
-    </div>
-  </div>
+<section class="review-cta" id="reviews" aria-labelledby="reviews-heading">
+  <p class="review-cta__eyebrow">Customer reviews</p>
+  <h2 id="reviews-heading">Moved with us? Tell Salem how we did.</h2>
+  <p>We're a small, locally owned crew, and honest reviews are how
+  neighbors find us. If we helped with your move, a short review on
+  Yelp means a lot — good or bad, we read every one.</p>
+  <p class="review-cta__buttons">
+    <a class="btn btn-primary" href="https://www.yelp.com/biz/rest-assured-moving-salem"
+       target="_blank" rel="noopener">Review us on Yelp</a>
+    <!-- Add the Google button here once the listing verifies and the
+         review link is generated. Do not publish a placeholder link. -->
+  </p>
+  <p class="review-cta__note">References from past jobs are available
+  on request — just ask.</p>
 </section>
 
-<section class="section" id="areas" aria-labelledby="areas-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Where we work</span>
-      <h2 id="areas-heading">Serving 25 Oregon towns</h2>
-      <p class="lede">Same flat hourly rate in every town — no location surcharges, no mileage fees inside our service area.</p>
-    </div>
-    <div class="town-checker" id="town-checker">
-  <h3>Do we cover your town?</h3>
-  <p>Type a town name to check it against our 25-town Oregon service area.</p>
-  <div class="town-checker-row">
-    <label class="sr-only" for="town-input">Town name</label>
-    <input type="text" id="town-input" placeholder="e.g. Keizer" autocomplete="off">
-    <button type="button" class="btn btn-primary" id="town-check-btn">Check</button>
-  </div>
-  <p class="town-result" id="town-result" role="status" aria-live="polite"></p>
-  <div class="town-chips" aria-label="All towns served"><span class="town-chip">Salem</span><span class="town-chip">Keizer</span><span class="town-chip">Woodburn</span><span class="town-chip">Wilsonville</span><span class="town-chip">Tigard</span><span class="town-chip">Portland</span><span class="town-chip">Beaverton</span><span class="town-chip">Gresham</span><span class="town-chip">Hillsboro</span><span class="town-chip">Milwaukie</span><span class="town-chip">Oregon City</span><span class="town-chip">Clackamas</span><span class="town-chip">Lake Oswego</span><span class="town-chip">Troutdale</span><span class="town-chip">Sheridan</span><span class="town-chip">Forest Grove</span><span class="town-chip">Silverton</span><span class="town-chip">Lincoln City</span><span class="town-chip">Dallas</span><span class="town-chip">Molalla</span><span class="town-chip">Aurora</span><span class="town-chip">Albany</span><span class="town-chip">Jefferson</span><span class="town-chip">Corvallis</span><span class="town-chip">Lebanon</span></div>
-</div>
-    <div class="note-box" style="margin-top:1.6rem;">
-  <h3>Salem move-day notes</h3>
-  <p>Two local rules worth planning around: on Salem residential streets, a parked vehicle or trailer generally may not exceed 23 feet in length, and downtown moves can require a parking permit for loading zones or metered spaces. Building access (elevators, loading docks, gate codes) is worth reserving before move day anywhere. Rules change — confirm current details on the City of Salem website before your move, and tell us what you arranged so the crew can plan around it.</p>
-</div>
-    <p style="margin-top:1.6rem;"><a class="btn btn-outline" href="service-area.html">View Full Service Area</a></p>
-  </div>
+
+
+<section class="hp-section hp-cream" id="faq">
+ <div class="hp-wrap">
+  <p class="hp-eyebrow">Common questions</p><h2>Straight answers</h2>
+  <details><summary>Do you provide the truck?</summary><p>No — we provide the crew, not the truck. You arrange your own rental truck, trailer, PODS, or container, and we handle the loading, unloading, packing, unpacking, and assembly around it. Keeping the truck in your name means you control that cost and schedule.</p></details>
+  <details><summary>Will you drive my rental truck?</summary><p>No. Driving stays with you — we meet you where the truck or container is and do the lifting at each end.</p></details>
+  <details><summary>How much will my move cost?</summary><p>$95/hr for 2 movers, $130/hr for 3, with a 2-hour minimum, then billed in 30-minute increments. Blankets, shrink wrap, and equipment are included; no fuel surcharges or mileage fees. Your rate is confirmed in writing before work begins.</p></details>
+  <details><summary>Can you come today?</summary><p>When a crew is free, yes: $115/hr for 2 movers, $155/hr for 3. Call or text 971-302-0120 by 12 pm — the quote form isn't checked fast enough for same-day jobs.</p></details>
+  <details><summary>What if I only need help with one heavy item?</summary><p>That's fine — in-home moves and single heavy items are regular work. The 2-hour minimum applies.</p></details>
+  <details><summary>How do I book?</summary><p>Use the <a href="quote.html">free quote form</a> or call/text 971-302-0120, daily 7 AM–7 PM. Tell us your date, towns, and what's moving; you get a flat hourly rate in writing within one business day.</p></details>
+  <p><a href="faq.html">See all FAQs →</a></p>
+ </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="faq-heading">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Common questions</span>
-      <h2 id="faq-heading">Answers before you pick up the phone</h2>
-    </div>
-    <div class="faq-list">
-      <details class="faq-item"><summary>Do you provide the moving truck?<span class="faq-toggle">+</span></summary><div class="faq-answer"><p>No — we provide the crew, not the truck. You arrange your own rental truck, trailer, PODS, or container, and we handle the loading, unloading, packing, unpacking, and assembly around it. Keeping the truck in your name means you control that cost and schedule.</p></div></details>
-      <details class="faq-item"><summary>How much does moving labor cost?<span class="faq-toggle">+</span></summary><div class="faq-answer"><p>$95 per hour for a 2-person crew and $130 per hour for a 3-person crew, with a 2-hour minimum, then billed in 30-minute increments. Blankets, shrink wrap, and equipment are included; there are no fuel surcharges or mileage fees. Your rate is confirmed in writing before work begins.</p></div></details>
-      <details class="faq-item"><summary>How many movers do I need?<span class="faq-toggle">+</span></summary><div class="faq-answer"><p>A 2-person crew handles most studio and 1-bedroom jobs. For 2–3 bedroom homes, heavy furniture, or stairs at both ends, a 3-person crew usually finishes faster and costs about the same overall. We'll recommend a crew size when we quote — no padding, no under-staffing.</p></div></details>
-      <details class="faq-item"><summary>What size rental truck or container should I get?<span class="faq-toggle">+</span></summary><div class="faq-answer"><p>As a rule of thumb: 10–12 ft for a studio or 1 bedroom, 15–17 ft for 2 bedrooms, and 20–26 ft for 3+ bedrooms. That's guidance only — you choose and book the rental. Tell us what you've reserved and we'll plan the load around it.</p></div></details>
-      <details class="faq-item"><summary>Can I book just loading, or just unloading?<span class="faq-toggle">+</span></summary><div class="faq-answer"><p>Yes — one end or both. Packing, unpacking, and furniture assembly are also available as standalone services with no move required.</p></div></details>
-      <details class="faq-item"><summary>Do you offer same-day service?<span class="faq-toggle">+</span></summary><div class="faq-answer"><p>When a crew is free, yes: $115/hr for 2 movers, $155/hr for 3. Call or text (971) 302-0120 by 12 pm — the quote form isn't checked fast enough for same-day jobs.</p></div></details>
-    </div>
-    <p style="margin-top:1.4rem;"><a class="btn btn-outline" href="faq.html">See All FAQs</a></p>
+<section class="hp-final">
+ <div class="hp-wrap">
+  <h2>Got the truck? <span>We've got the crew.</span></h2>
+  <p>$95/hr for 2 movers · $130/hr for 3 · 2-hour minimum · Open daily 7 AM–7 PM in Salem, Portland &amp; 23 more Oregon towns.</p>
+  <div class="hp-ctas hp-ctas-center">
+   <a class="hp-btn hp-btn-gold" href="quote.html">Get a free quote →</a>
+   <a class="hp-btn hp-btn-outline" href="tel:+19713020120">Call/text 971-302-0120</a>
   </div>
+ </div>
 </section>
-
-<section class="cta-band">
-  <div class="container">
-    <span class="eyebrow">Free, no-obligation quotes</span>
-    <h2>Moving day is closer than you think.</h2>
-    <p>Get your crew on the schedule before your date fills up. Free quote, usually within one business day.</p>
-    <div class="btn-group" style="justify-content:center;margin-top:1.4rem;">
-      <a class="btn btn-primary btn-lg" href="quote.html">Request a Free Quote</a>
-      <a class="btn btn-outline-light btn-lg" href="tel:+19713020120">Call (971) 302-0120</a>
-    </div>
-  </div>
-</section>
-
+</main>
 </main>
 <footer class="site-footer">
   <div class="container">
